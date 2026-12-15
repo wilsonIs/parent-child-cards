@@ -9,13 +9,14 @@ export default defineConfig({
     vue(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: [
-        'manifest.json',
-        'assets/icons/icon-192.jpg',
-        'assets/icons/icon-512.jpg',
-      ],
+      // 注意：这里只保留 glob 覆盖不到的文件。
+      // 图标已由 globPatterns 收录，若在此重复声明，Workbox 会抛
+      // add-to-cache-list-conflicting-entries，整个 SW 直接不工作。
+      includeAssets: ['manifest.json'],
       manifest: false,
       workbox: {
+        // 关键：运行时内联，避免被拆成 AMD 独立 chunk（Worker 里无法加载）
+        inlineWorkboxRuntime: true,
         // 预缓存：构建产物（JS/CSS/HTML）+ manifest + 图标
         // Workbox 会为每个文件计算 hash 作为 revision，内容变了 revision 变，SW 自动更新
         globPatterns: ['**/*.{js,css,html,json,svg,woff2,jpg,png,webp,gif}'],
