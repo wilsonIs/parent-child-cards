@@ -1,10 +1,14 @@
 import { ref } from 'vue'
 import { useSettingsStore } from '@/stores/settings'
+import { resolveMediaUrl, revokeMediaUrl } from '@/services/mediaCache'
 
 /**
  * 朗读控制 composable（语音卡片播放按钮共用）。
  * 模块级单例音频：所有使用方共享同一个 <audio>，保证同一时刻只有一条在播，
  * 点另一张卡会自动打断当前这张；点同一张卡则在播放/暂停间切换。
+ *
+ * 已离线缓存的资源优先用本地 Blob（Cache API / IndexedDB 兜底）生成 objectURL，
+ * 无 Service Worker 的环境（微信 iOS / 部分 X5）也能播本地缓存。
  */
 const audioEl =
   typeof Audio !== 'undefined' ? new Audio() : (null as HTMLAudioElement | null)
@@ -41,13 +45,18 @@ export function useSharedAudio() {
   wire()
   const settings = useSettingsStore()
 
-  function play(id: string, src: string) {
+  async function play(id: string, src: string) {
     if (!audioEl) return
     endedId.value = null
     // 切到新卡片时重置音源与进度；同一张卡片暂停后继续则保留进度
     if (audioEl.dataset.audioId !== id) {
+      // 释放上一条的 objectURL
+      if (audioEl.dataset.audioSrc) revokeMediaUrl(audioEl.dataset.audioSrc)
+      const { url } = await resolveMediaUrl(src)
+      if (!audioEl) return // 等待期间可能已被销毁
       audioEl.dataset.audioId = id
-      audioEl.src = src
+      audioEl.dataset.audioSrc = src
+      audioEl.src = url
       audioEl.currentTime = 0
     }
     audioEl.playbackRate = settings.settings.playbackRate
@@ -59,13 +68,16 @@ export function useSharedAudio() {
   function toggle(id: string, src: string) {
     if (!audioEl) return
     if (activeId.value === id && playing.value) audioEl.pause()
-    else play(id, src)
+    else void play(id, src)
   }
 
   function stop() {
     if (!audioEl) return
     audioEl.pause()
     audioEl.currentTime = 0
+    if (audioEl.dataset.audioSrc) revokeMediaUrl(audioEl.dataset.audioSrc)
+    audioEl.dataset.audioId = ''
+    audioEl.dataset.audioSrc = ''
     activeId.value = null
     playing.value = false
     loading.value = false

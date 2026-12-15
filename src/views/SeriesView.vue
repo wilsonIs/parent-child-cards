@@ -5,6 +5,7 @@ import { useDataStore } from '@/stores/data'
 import AppHeader from '@/components/AppHeader.vue'
 import EmptyState from '@/components/EmptyState.vue'
 import LazyImg from '@/components/LazyImg.vue'
+import CachedBadge from '@/components/CachedBadge.vue'
 import { SERIES_META } from '@/config/modules'
 
 const route = useRoute()
@@ -88,6 +89,7 @@ function open(id: string) {
               {{ st.age }} · {{ st.duration }}
             </p>
           </div>
+          <CachedBadge :paths="[st.audio, st.cover]" />
           <span class="shrink-0 text-lg text-ink-muted">▸</span>
         </button>
       </div>

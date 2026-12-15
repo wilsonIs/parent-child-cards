@@ -2,6 +2,7 @@
 import { computed, onMounted, ref } from 'vue'
 import { useSettingsStore } from '@/stores/settings'
 import { useSharedAudio } from '@/composables/useSharedAudio'
+import CachedBadge from '@/components/CachedBadge.vue'
 import type { Learn } from '@/types'
 
 const props = defineProps<{ learn: Learn }>()
@@ -49,6 +50,7 @@ function onPlay() {
           {{ learn.resourceType }}
         </span>
         <span v-if="learn.grade" class="chip chip-off">{{ learn.grade }}</span>
+        <CachedBadge :paths="[learn.audio, learn.image]" />
       </div>
 
       <h3 class="mt-2 text-base font-bold leading-snug text-ink">

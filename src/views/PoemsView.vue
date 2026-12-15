@@ -7,9 +7,11 @@ import PoemCard from '@/components/PoemCard.vue'
 import { useDataStore } from '@/stores/data'
 import { useSettingsStore } from '@/stores/settings'
 import { useSharedAudio } from '@/composables/useSharedAudio'
+import { useMediaCache } from '@/composables/useMediaCache'
 import { GRADE_LEVEL } from '@/config/modules'
 
 const { stop: stopAudio } = useSharedAudio()
+const { isCached, stateTick } = useMediaCache()
 // 离开页面时停止朗读，避免音频在后台继续播放
 onBeforeUnmount(stopAudio)
 
@@ -41,6 +43,12 @@ const filteredNote = computed(() => {
   if (gradeLevel.value === null) return ''
   return `已按「${settings.settings.childGrade}」筛选（${filtered.value.length} 篇）· 可在设置中修改`
 })
+
+/** 已缓存朗读的篇目数（随缓存索引刷新） */
+const cachedCount = computed(() => {
+  void stateTick.value
+  return filtered.value.filter((p) => p.audio && isCached(p.audio)).length
+})
 </script>
 
 <template>
@@ -58,6 +66,7 @@ const filteredNote = computed(() => {
             filteredNote ||
             `共 ${filtered.length} 篇 · 由 chinese-poetry 开源数据集自动同步（MIT 许可 · 古籍公版）`
           }}
+          · 已缓存 {{ cachedCount }}/{{ filtered.length }}
         </p>
         <PoemCard v-for="p in filtered" :key="p.id" :poem="p" />
       </div>

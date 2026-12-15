@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import AppHeader from '@/components/AppHeader.vue'
+import OfflineCachePanel from '@/components/OfflineCachePanel.vue'
 import { useSettingsStore } from '@/stores/settings'
 import { useFavoritesStore } from '@/stores/favorites'
 import { useTodayStore } from '@/stores/today'
@@ -131,6 +132,9 @@ function clearAll() {
           </button>
         </div>
       </section>
+
+      <!-- 离线缓存（分档下载 / 进度 / 配额 / 清理） -->
+      <OfflineCachePanel />
 
       <!-- 3. 数据管理 -->
       <section class="card-soft space-y-3 p-4">

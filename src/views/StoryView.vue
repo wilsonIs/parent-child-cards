@@ -3,6 +3,7 @@ import { computed, nextTick, ref, watch } from 'vue'
 import { useRouter } from 'vue-router'
 import { useDataStore } from '@/stores/data'
 import AppHeader from '@/components/AppHeader.vue'
+import CachedBadge from '@/components/CachedBadge.vue'
 import { SERIES_META } from '@/config/modules'
 import { useSwipeHint } from '@/composables/useSwipeHint'
 import type { Story } from '@/types'
@@ -301,6 +302,7 @@ function mergedCats(story: Story): string[] {
               class="chip bg-white/25 text-white backdrop-blur-sm"
               >{{ c }}</span
             >
+            <CachedBadge :paths="[card.story.audio, card.story.cover]" />
           </div>
           <p
             class="relative max-w-sm text-sm leading-relaxed text-white/90 drop-shadow-sm"

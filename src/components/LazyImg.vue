@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref } from 'vue'
+import { resolveMediaUrl, revokeMediaUrl } from '@/services/mediaCache'
 
 const props = defineProps<{
   src: string
@@ -12,13 +13,18 @@ const el = ref<HTMLElement | null>(null)
 let observer: IntersectionObserver | null = null
 const actualSrc = ref('')
 
+async function load() {
+  const { url } = await resolveMediaUrl(props.src)
+  if (el.value) actualSrc.value = url
+}
+
 onMounted(() => {
   if (!el.value) return
   observer = new IntersectionObserver(
     (entries) => {
       for (const entry of entries) {
         if (entry.isIntersecting) {
-          actualSrc.value = props.src
+          void load()
           observer?.disconnect()
           observer = null
         }
@@ -31,6 +37,7 @@ onMounted(() => {
 
 onBeforeUnmount(() => {
   observer?.disconnect()
+  revokeMediaUrl(props.src)
 })
 </script>
 

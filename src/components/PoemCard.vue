@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useSharedAudio } from '@/composables/useSharedAudio'
+import CachedBadge from '@/components/CachedBadge.vue'
 import type { Poem } from '@/types'
 
 const props = defineProps<{ poem: Poem }>()
@@ -46,6 +47,7 @@ function onPlay() {
       </span>
       <span v-if="poem.grade" class="chip chip-off">{{ poem.grade }}</span>
       <span v-if="poem.author" class="chip chip-off">{{ poem.author }}</span>
+      <CachedBadge :paths="[poem.audio]" />
     </div>
 
     <h3 class="text-lg font-bold leading-snug text-ink">{{ poem.title }}</h3>

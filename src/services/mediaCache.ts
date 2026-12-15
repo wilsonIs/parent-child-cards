@@ -1,0 +1,520 @@
+/**
+ * 离线媒体缓存核心服务（单例）。
+ *
+ * 双后端：
+ * - 主路径：Service Worker + Cache API（pcc-media-<version>）；
+ * - 兜底：IndexedDB 存 Blob（无 SW 环境，如微信 iOS / 部分安卓 X5）。
+ *
+ * 不使用 localStorage 存媒体。元数据索引（path/size/version/ts/group/backend）
+ * 独立维护，列表页据此显示「已缓存 X/Y」，不做全量扫描。
+ */
+import { CACHE_VERSION, MEDIA_CACHE } from './cacheVersion'
+import {
+  idbAllMeta,
+  idbClearAll,
+  idbClearGroup,
+  idbDeleteBlob,
+  idbDeleteMeta,
+  idbGetBlob,
+  idbPutBlob,
+  idbPutMeta,
+  isIdbAvailable,
+} from './idbMedia'
+import type {
+  GroupProgress,
+  MediaEntry,
+  MediaGroupId,
+  MediaManifest,
+  MediaMeta,
+} from '@/types/media'
+import manifestJson from '@/data/media-manifest.json'
+
+/* -------------------------------------------------------------------------- */
+/* 基础工具                                                                    */
+/* -------------------------------------------------------------------------- */
+
+/** 站点相对路径 → 完整 URL（尊重 --base=/parent-child-cards/） */
+export function assetUrl(path: string): string {
+  const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '')
+  const p = path.replace(/^\//, '')
+  return `${base}/${p}`
+}
+
+/** 任意 src（完整 URL 或相对路径）→ 清单里的相对路径 */
+export function toAssetPath(src: string): string {
+  const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '')
+  let p = src
+  if (base && p.startsWith(base)) p = p.slice(base.length)
+  return p.replace(/^\/+/, '')
+}
+
+function contentType(path: string): string {
+  if (path.endsWith('.mp3')) return 'audio/mpeg'
+  if (path.endsWith('.wav')) return 'audio/wav'
+  if (path.endsWith('.m4a')) return 'audio/mp4'
+  if (path.endsWith('.jpg') || path.endsWith('.jpeg')) return 'image/jpeg'
+  if (path.endsWith('.png')) return 'image/png'
+  if (path.endsWith('.webp')) return 'image/webp'
+  if (path.endsWith('.gif')) return 'image/gif'
+  return 'application/octet-stream'
+}
+
+export function cacheApiAvailable(): boolean {
+  return typeof caches !== 'undefined'
+}
+
+export function swAvailable(): boolean {
+  return typeof navigator !== 'undefined' && 'serviceWorker' in navigator
+}
+
+/* -------------------------------------------------------------------------- */
+/* 单例状态                                                                    */
+/* -------------------------------------------------------------------------- */
+
+const manifest = manifestJson as unknown as MediaManifest
+
+/** path → 元数据（内存索引；启动时从后端回填） */
+const metaMap = new Map<string, MediaMeta>()
+
+const GROUP_ORDER: MediaGroupId[] = [
+  'shell',
+  'learn',
+  'dishes',
+  'games',
+  'themed',
+  'voices',
+  'story',
+  'poem',
+]
+
+function emptyProgress(total = 0, bytesTotal = 0): GroupProgress {
+  return {
+    status: 'idle',
+    done: 0,
+    total,
+    bytes: 0,
+    bytesTotal,
+    failed: [],
+  }
+}
+
+const groupProgress = new Map<MediaGroupId, GroupProgress>()
+
+/* -------------------------------------------------------------------------- */
+/* 清单访问                                                                    */
+/* -------------------------------------------------------------------------- */
+
+export function getManifest(): MediaManifest {
+  return manifest
+}
+
+export function entriesOf(group: MediaGroupId): MediaEntry[] {
+  return manifest.entries.filter((e) => e.group === group)
+}
+
+export function groupSummary(group: MediaGroupId) {
+  return manifest.groups[group]
+}
+
+/* -------------------------------------------------------------------------- */
+/* 元数据 / 存活校验                                                           */
+/* -------------------------------------------------------------------------- */
+
+function remember(meta: MediaMeta) {
+  metaMap.set(meta.path, meta)
+  for (const fn of listeners) fn()
+}
+
+function forget(path: string) {
+  metaMap.delete(path)
+  for (const fn of listeners) fn()
+}
+
+/** 仅查内存索引（列表徽标用，不碰后端） */
+export function isCached(path?: string): boolean {
+  if (!path) return false
+  const meta = metaMap.get(toAssetPath(path))
+  return Boolean(meta && meta.version === CACHE_VERSION)
+}
+
+/** 实际到后端校验一条资源是否可读（播放前兜底用） */
+export async function verifyCached(path: string): Promise<boolean> {
+  const p = toAssetPath(path)
+  const meta = metaMap.get(p)
+  if (!meta || meta.version !== CACHE_VERSION) return false
+  if (meta.backend === 'cache') {
+    if (!cacheApiAvailable()) return false
+    const cache = await caches.open(MEDIA_CACHE)
+    return (await cache.match(assetUrl(p))) !== undefined
+  }
+  const blob = await idbGetBlob(p)
+  return blob !== null
+}
+
+export function cachedCountOf(group: MediaGroupId): number {
+  const total = entriesOf(group)
+  let n = 0
+  for (const e of total) if (metaMap.has(e.path)) n++
+  return n
+}
+
+/* -------------------------------------------------------------------------- */
+/* 后端读写                                                                    */
+/* -------------------------------------------------------------------------- */
+
+async function readFromCacheApi(path: string): Promise<Blob | null> {
+  if (!cacheApiAvailable()) return null
+  const cache = await caches.open(MEDIA_CACHE)
+  const res = await cache.match(assetUrl(path))
+  if (!res) return null
+  return res.blob()
+}
+
+async function storeToBackend(
+  entry: MediaEntry,
+  blob: Blob,
+): Promise<'cache' | 'idb'> {
+  // 主路径：Cache API 可用就写 Cache API；否则落 IDB 兜底。
+  if (cacheApiAvailable()) {
+    const cache = await caches.open(MEDIA_CACHE)
+    const res = new Response(blob, {
+      headers: { 'Content-Type': contentType(entry.path) },
+    })
+    await cache.put(assetUrl(entry.path), res)
+    return 'cache'
+  }
+  if (!isIdbAvailable()) throw new Error('无可用存储后端')
+  await idbPutBlob(entry.path, blob)
+  return 'idb'
+}
+
+async function removeFromBackend(meta: MediaMeta): Promise<void> {
+  if (meta.backend === 'cache' && cacheApiAvailable()) {
+    const cache = await caches.open(MEDIA_CACHE)
+    await cache.delete(assetUrl(meta.path))
+  } else if (meta.backend === 'idb') {
+    await idbDeleteBlob(meta.path)
+  }
+  await idbDeleteMeta(meta.path)
+  forget(meta.path)
+}
+
+/** 启动时回填元数据索引，并清理版本过期条目 */
+export async function initCache(): Promise<void> {
+  // 1) IDB 元数据
+  if (isIdbAvailable()) {
+    const metas = await idbAllMeta()
+    for (const m of metas) {
+      if (m.version !== CACHE_VERSION) {
+        await removeFromBackend(m)
+      } else {
+        remember(m)
+      }
+    }
+  }
+  // 2) Cache API 键名回填（一次性对账，不参与渲染期扫描）
+  if (cacheApiAvailable()) {
+    const cache = await caches.open(MEDIA_CACHE)
+    const keys = await cache.keys()
+    for (const req of keys) {
+      const path = toAssetPath(req.url)
+      if (metaMap.has(path)) continue
+      const entry = manifest.entries.find((e) => e.path === path)
+      remember({
+        path,
+        size: entry?.size ?? 0,
+        version: CACHE_VERSION,
+        ts: Date.now(),
+        group: entry?.group ?? 'misc',
+        backend: 'cache',
+      })
+    }
+  }
+  // 3) 初始化各分组进度快照
+  for (const g of GROUP_ORDER) {
+    const list = entriesOf(g)
+    const summary = groupSummary(g)
+    groupProgress.set(
+      g,
+      emptyProgress(list.length, summary?.bytes ?? 0),
+    )
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/* 下载并发池（并发 5，位于 4~6 区间；暂停 / 继续 / 失败重试）                 */
+/* -------------------------------------------------------------------------- */
+
+const CONCURRENCY = 5
+const MAX_ATTEMPTS = 3
+
+interface Task {
+  entry: MediaEntry
+  group: MediaGroupId
+  attempts: number
+}
+
+const queue: Task[] = []
+let active = 0
+let paused = false
+let running = false
+
+function snapshot(group: MediaGroupId): GroupProgress {
+  return groupProgress.get(group) ?? emptyProgress()
+}
+
+type Listener = () => void
+const listeners = new Set<Listener>()
+
+/** 订阅索引/进度变化；返回退订函数 */
+export function subscribe(fn: Listener): () => void {
+  listeners.add(fn)
+  return () => listeners.delete(fn)
+}
+
+function emit(group: MediaGroupId) {
+  void group
+  for (const fn of listeners) fn()
+}
+
+/** 队列排空且无在途任务时，把分组状态收尾为 done / error */
+function maybeFinish(group: MediaGroupId) {
+  if (queue.length === 0 && active === 0) {
+    const s = snapshot(group)
+    if (s.status === 'running') s.status = s.failed.length ? 'error' : 'done'
+  }
+}
+
+async function fetchBlob(entry: MediaEntry): Promise<Blob> {
+  const res = await fetch(assetUrl(entry.path), { credentials: 'same-origin' })
+  if (!res.ok) throw new Error(`HTTP ${res.status}`)
+  return await res.blob()
+}
+
+async function runTask(task: Task): Promise<void> {
+  const s = snapshot(task.group)
+  try {
+    const blob = await fetchBlob(task.entry)
+    const backend = await storeToBackend(task.entry, blob)
+    const meta: MediaMeta = {
+      path: task.entry.path,
+      size: blob.size || task.entry.size,
+      version: CACHE_VERSION,
+      ts: Date.now(),
+      group: task.group,
+      backend,
+    }
+    await idbPutMeta(meta)
+    remember(meta)
+    s.done += 1
+    s.bytes += meta.size
+    s.failed = s.failed.filter((p) => p !== task.entry.path)
+  } catch (err) {
+    if (task.attempts < MAX_ATTEMPTS) {
+      task.attempts += 1
+      // 退避后重新入队
+      await new Promise((r) => setTimeout(r, 800 * task.attempts))
+      queue.push(task)
+      return
+    }
+    if (!s.failed.includes(task.entry.path)) s.failed.push(task.entry.path)
+    console.warn('离线下载失败', task.entry.path, err)
+  } finally {
+    active -= 1
+    maybeFinish(task.group)
+    emit(task.group)
+  }
+}
+
+async function pump() {
+  if (running) return
+  running = true
+  try {
+    while (!paused) {
+      if (active >= CONCURRENCY) {
+        await new Promise((r) => setTimeout(r, 120))
+        continue
+      }
+      const task = queue.shift()
+      if (!task) break
+      active += 1
+      void runTask(task)
+    }
+  } finally {
+    running = false
+    // 暂停后队列里仍有任务；恢复时再次触发
+    if (queue.length > 0 && !paused) void pump()
+  }
+}
+
+/** 入队一个分组中尚未缓存的条目 */
+export function startGroup(group: MediaGroupId): void {
+  const s = snapshot(group)
+  const pending = entriesOf(group).filter((e) => !metaMap.has(e.path))
+  if (pending.length === 0) {
+    s.status = 'done'
+    return
+  }
+  s.status = 'running'
+  s.failed = []
+  for (const entry of pending) queue.push({ entry, group, attempts: 0 })
+  void pump()
+}
+
+export function pauseAll(): void {
+  paused = true
+  for (const s of groupProgress.values()) {
+    if (s.status === 'running') s.status = 'paused'
+  }
+}
+
+export function resumeAll(): void {
+  paused = false
+  for (const s of groupProgress.values()) {
+    if (s.status === 'paused') s.status = 'running'
+  }
+  void pump()
+}
+
+/** 重试某分组上次失败的条目 */
+export function retryFailed(group: MediaGroupId): void {
+  const s = snapshot(group)
+  for (const path of s.failed) {
+    const entry = manifest.entries.find((e) => e.path === path)
+    if (entry) queue.push({ entry, group, attempts: 0 })
+  }
+  s.failed = []
+  s.status = 'running'
+  void pump()
+}
+
+export function getProgress(group: MediaGroupId): GroupProgress {
+  return snapshot(group)
+}
+
+export function allGroups(): MediaGroupId[] {
+  return GROUP_ORDER
+}
+
+/* -------------------------------------------------------------------------- */
+/* 清理                                                                        */
+/* -------------------------------------------------------------------------- */
+
+export async function clearGroup(group: MediaGroupId): Promise<void> {
+  const metas = [...metaMap.values()].filter((m) => m.group === group)
+  for (const m of metas) await removeFromBackend(m)
+  if (cacheApiAvailable()) {
+    const cache = await caches.open(MEDIA_CACHE)
+    const keys = await cache.keys()
+    for (const req of keys) {
+      const path = toAssetPath(req.url)
+      const entry = manifest.entries.find((e) => e.path === path)
+      if (entry?.group === group) await cache.delete(req)
+    }
+  }
+  await idbClearGroup(group)
+  for (const m of metas) forget(m.path)
+  groupProgress.set(group, emptyProgress(entriesOf(group).length, groupSummary(group)?.bytes ?? 0))
+}
+
+export async function clearAll(): Promise<void> {
+  if (cacheApiAvailable()) {
+    const cache = await caches.open(MEDIA_CACHE)
+    const keys = await cache.keys()
+    await Promise.all(keys.map((k) => cache.delete(k)))
+  }
+  await idbClearAll()
+  metaMap.clear()
+  for (const g of GROUP_ORDER) {
+    groupProgress.set(g, emptyProgress(entriesOf(g).length, groupSummary(g)?.bytes ?? 0))
+  }
+}
+
+/* -------------------------------------------------------------------------- */
+/* 配额 / 持久化 / 网络类型                                                    */
+/* -------------------------------------------------------------------------- */
+
+export interface QuotaInfo {
+  usage?: number
+  quota?: number
+  persisted: boolean
+}
+
+export async function estimateQuota(): Promise<QuotaInfo | null> {
+  if (typeof navigator === 'undefined' || !navigator.storage?.estimate) return null
+  try {
+    const { usage, quota } = await navigator.storage.estimate()
+    let persisted = false
+    try {
+      persisted = (await navigator.storage.persisted?.()) ?? false
+    } catch {
+      persisted = false
+    }
+    return { usage, quota, persisted }
+  } catch {
+    return null
+  }
+}
+
+export async function requestPersist(): Promise<boolean> {
+  if (typeof navigator === 'undefined' || !navigator.storage?.persist) return false
+  try {
+    return (await navigator.storage.persist()) === true
+  } catch {
+    return false
+  }
+}
+
+/** 是否按蜂窝网络估算（全量下载仅 Wi-Fi 时允许） */
+export function isCellular(): boolean {
+  const nav = navigator as Navigator & {
+    connection?: { effectiveType?: string; type?: string }
+  }
+  const conn = nav.connection
+  if (!conn) return false // 拿不到网络类型时由 UI 二次确认兜底
+  if (conn.type === 'cellular') return true
+  return ['2g', '3g', 'slow-2g'].includes(conn.effectiveType ?? '')
+}
+
+/* -------------------------------------------------------------------------- */
+/* 播放 / 图片解析（无 SW 时用 objectURL 从 IDB/Cache 取回）                   */
+/* -------------------------------------------------------------------------- */
+
+const objectUrls = new Map<string, string>()
+
+/**
+ * 返回可直接赋给 <audio>/<img> 的地址：
+ * - 已缓存：从后端取 Blob 生成 objectURL（Cache API / IDB 都走这条）；
+ * - 未缓存：返回网络相对/绝对地址，元素正常走网络。
+ */
+export async function resolveMediaUrl(
+  src: string,
+): Promise<{ url: string; blobUrl: boolean }> {
+  const path = toAssetPath(src)
+  let blob: Blob | null = null
+  const meta = metaMap.get(path)
+  if (meta && meta.version === CACHE_VERSION) {
+    blob = meta.backend === 'idb' ? await idbGetBlob(path) : await readFromCacheApi(path)
+  }
+  if (!blob) {
+    // 索引在但后端丢了：兜底再试一次 Cache API
+    blob = await readFromCacheApi(path)
+  }
+  if (!blob) return { url: assetUrl(path), blobUrl: false }
+
+  const existing = objectUrls.get(path)
+  if (existing) URL.revokeObjectURL(existing)
+  const url = URL.createObjectURL(blob)
+  objectUrls.set(path, url)
+  return { url, blobUrl: true }
+}
+
+/** 切换条目时释放旧的 objectURL，避免内存泄漏 */
+export function revokeMediaUrl(path: string) {
+  const p = toAssetPath(path)
+  const url = objectUrls.get(p)
+  if (url) {
+    URL.revokeObjectURL(url)
+    objectUrls.delete(p)
+  }
+}

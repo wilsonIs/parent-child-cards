@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import CachedBadge from '@/components/CachedBadge.vue'
 import type { Story } from '@/types'
 
 defineProps<{ story: Story }>()
@@ -47,6 +48,7 @@ function open(id: string) {
           class="chip chip-off !px-2 !py-0.5 !text-xs"
           >{{ c }}</span
         >
+        <CachedBadge :paths="[story.audio, story.cover]" />
       </div>
       <div class="mt-auto flex items-center gap-2 pr-11 text-xs text-ink-muted">
         <span>{{ story.age }}</span>

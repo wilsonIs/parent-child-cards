@@ -5,6 +5,7 @@ import { storeToRefs } from 'pinia'
 import { useDataStore } from '@/stores/data'
 import { useSettingsStore } from '@/stores/settings'
 import { useAudio, fmtTime } from '@/composables/useAudio'
+import { resolveMediaUrl, revokeMediaUrl } from '@/services/mediaCache'
 import AppHeader from '@/components/AppHeader.vue'
 import EmptyState from '@/components/EmptyState.vue'
 
@@ -18,10 +19,22 @@ const id = computed(() => String(route.params.id))
 const story = computed(() => data.storyById(id.value))
 
 const audioRef = ref<HTMLAudioElement | null>(null)
+const audioSrc = ref('')
 const { playing, loading, current, duration, ended, bind, unbind, toggle, seek, applyRate, play, reset } =
   useAudio()
 
 const noAudio = computed(() => !story.value?.audio)
+
+/** 解析音源：已缓存则用本地 Blob objectURL，否则回退网络地址 */
+async function resolveAudio(src?: string) {
+  if (!src) {
+    audioSrc.value = ''
+    return
+  }
+  revokeMediaUrl(src)
+  const { url } = await resolveMediaUrl(src)
+  audioSrc.value = url
+}
 const rates = [0.75, 1, 1.25]
 const autoAdvancing = ref(false)
 
@@ -71,6 +84,7 @@ watch(
     settings.recordView('story', id.value)
     reset()
     if (autoAdvancing.value) autoAdvancing.value = false
+    void resolveAudio(story.value?.audio)
     nextTick(() => {
       if (!noAudio.value) play()
     })
@@ -97,6 +111,7 @@ watch(story, (s) => {
     const img = new Image()
     img.src = s.cover
   }
+  void resolveAudio(s?.audio)
 })
 </script>
 
@@ -230,7 +245,7 @@ watch(story, (s) => {
       </p>
     </div>
 
-    <audio ref="audioRef" :src="story.audio || undefined" />
+    <audio ref="audioRef" :src="audioSrc || story.audio || undefined" />
   </div>
   <div v-else class="flex h-full flex-col">
     <AppHeader title="故事" showBack colorClass="story" />

@@ -1,9 +1,14 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, onMounted } from 'vue'
 import { usePWAUpdate } from '@/composables/usePWAUpdate'
+import { useMediaCache } from '@/composables/useMediaCache'
 
 // PWA 更新检测
 const { needRefresh, offlineReady, update, close } = usePWAUpdate()
+
+// 离线缓存：回填索引、对账过期条目，并自动缓存首屏壳资源
+const { init: initMediaCache } = useMediaCache()
+onMounted(() => void initMediaCache())
 
 // 需要缓存的页面组件名（与路由 meta.keepAlive 对应）
 const cachedViews = computed(() => [

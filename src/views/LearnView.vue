@@ -8,9 +8,11 @@ import LearnCard from '@/components/LearnCard.vue'
 import { useDataStore } from '@/stores/data'
 import { useSettingsStore } from '@/stores/settings'
 import { useSharedAudio } from '@/composables/useSharedAudio'
+import { useMediaCache } from '@/composables/useMediaCache'
 import { LEARN_GRADES, LEARN_SUBJECTS } from '@/config/modules'
 
 const { play, stop: stopAudio, endedId } = useSharedAudio()
+const { isCached, stateTick } = useMediaCache()
 // 离开页面（含 keep-alive 缓存）时停止朗读，避免后台继续播放
 onBeforeUnmount(stopAudio)
 onDeactivated(stopAudio)
@@ -36,6 +38,12 @@ const filtered = computed(() =>
     return subjectOk && gradeOk
   }),
 )
+
+/** 已缓存的知识卡片数（封面或朗读命中即计） */
+const cachedCount = computed(() => {
+  void stateTick.value
+  return filtered.value.filter((l) => isCached(l.audio) || isCached(l.image)).length
+})
 
 // 自动听下一个：当前卡片播完且开启连播，就播同列表下一条
 watch(endedId, (id) => {
@@ -76,6 +84,9 @@ watch(endedId, (id) => {
 
     <div class="flex-1 overflow-y-auto">
       <div v-if="filtered.length" class="grid grid-cols-1 gap-3 p-4 md:grid-cols-2 md:gap-4 md:p-6 lg:grid-cols-3 lg:gap-5 lg:p-8">
+        <p class="text-xs text-ink-muted lg:col-span-3">
+          已缓存 {{ cachedCount }}/{{ filtered.length }}
+        </p>
         <LearnCard v-for="l in filtered" :key="l.id" :learn="l" />
       </div>
       <EmptyState

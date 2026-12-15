@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vue-tsc -b && vite build",
+    "manifest": "node scripts/build-media-manifest.mjs",
+    "build": "node scripts/build-media-manifest.mjs && vue-tsc -b && vite build",
     "preview": "vite preview",
     "check": "vue-tsc --noEmit"
   },
