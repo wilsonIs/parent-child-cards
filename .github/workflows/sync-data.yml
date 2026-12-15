@@ -22,8 +22,6 @@ jobs:
       - uses: actions/checkout@v4
 
       - uses: pnpm/action-setup@v4
-        with:
-          version: 9
 
       - uses: actions/setup-node@v4
         with:
@@ -45,6 +43,8 @@ jobs:
         run: pip install edge-tts
 
       - name: Generate missing story audio (Edge TTS)
+        # 音频生成是尽力而为的幂等步骤，Edge TTS 偶发 403 不应阻断数据提交
+        continue-on-error: true
         run: python3 scripts/tts.py
 
       - name: Commit and push if changed
