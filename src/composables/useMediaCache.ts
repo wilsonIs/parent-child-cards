@@ -116,10 +116,12 @@ export function useMediaCache() {
     return ok
   }
 
-  /** 全量下载前的可行性判断：配额不足 / 蜂窝网络时禁用 */
-  function fullDownloadBlocked(reason: { quota: boolean; network: boolean }) {
-    reason.quota = false
-    reason.network = false
+  /**
+   * 全量下载前的可行性判断：配额不足 / 蜂窝网络时禁用。
+   * 纯函数，不写任何 ref —— 原来在 computed 里改 ref 会让按钮状态抖动。
+   */
+  function downloadBlocked() {
+    const reason = { quota: false, network: false }
     if (isCellular()) reason.network = true
     const q = quota.value
     if (q?.quota && q?.usage !== undefined) {
@@ -130,7 +132,7 @@ export function useMediaCache() {
       // 预留 20% 余量；剩余配额低于所需则禁用全量
       if (q.quota - q.usage < needed * 1.2) reason.quota = true
     }
-    return reason.quota || reason.network
+    return { ...reason, blocked: reason.quota || reason.network }
   }
 
   return {
@@ -152,7 +154,7 @@ export function useMediaCache() {
     clearEverything,
     refreshQuota,
     persist,
-    fullDownloadBlocked,
+    downloadBlocked,
   }
 }
 

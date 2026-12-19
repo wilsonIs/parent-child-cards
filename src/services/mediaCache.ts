@@ -291,15 +291,8 @@ export async function initCache(): Promise<void> {
       })
     }
   }
-  // 3) 初始化各分组进度快照
-  for (const g of GROUP_ORDER) {
-    const list = entriesOf(g)
-    const summary = groupSummary(g)
-    groupProgress.set(
-      g,
-      emptyProgress(list.length, summary?.bytes ?? 0),
-    )
-  }
+  // 3) 用真实缓存回填各组进度基线（重启后进度不归零，与徽标同源）
+  for (const g of GROUP_ORDER) refreshBaseline(g)
   scheduleEmit()
 }
 
@@ -316,10 +309,35 @@ interface Task {
   attempts: number
 }
 
-const queue: Task[] = []
-let active = 0
+interface GroupPool {
+  queue: Task[]
+  active: number
+}
+
+/**
+ * 每个分组一条队列。
+ * 之前用单一队列 + FIFO，导致「点了故事(551 条)后再点古诗(887 条)」，
+ * 古诗的任务排在故事后面，要等故事全下完才开始 —— 体感就是没有并发。
+ * 现在组间轮转取任务，多模块同时推进；总并发仍然是 5（浏览器单域 6 连接）。
+ */
+const pools = new Map<MediaGroupId, GroupPool>()
+
+function poolOf(group: MediaGroupId): GroupPool {
+  let p = pools.get(group)
+  if (!p) {
+    p = { queue: [], active: 0 }
+    pools.set(group, p)
+  }
+  return p
+}
+
+/** 在途文件，防止「继续下载」时重复入队同一文件 */
+const inFlight = new Set<string>()
+let totalActive = 0
 let paused = false
-let running = false
+let pumping = false
+/** 组间轮转游标 */
+let rrCursor = 0
 
 function snapshot(group: MediaGroupId): GroupProgress {
   return groupProgress.get(group) ?? emptyProgress()
@@ -336,15 +354,55 @@ export function subscribe(fn: Listener): () => void {
 
 function emit(group: MediaGroupId) {
   void group
-  for (const fn of listeners) fn()
+  scheduleEmit()
 }
 
-/** 队列排空且无在途任务时，把分组状态收尾为 done / error */
+/** 该组是否还有排队或在途任务 */
+function hasWork(group: MediaGroupId): boolean {
+  const p = pools.get(group)
+  return Boolean(p && (p.queue.length > 0 || p.active > 0))
+}
+
+/** 只以「本组」队列与在途任务判断收尾，不再受其他组影响 */
 function maybeFinish(group: MediaGroupId) {
-  if (queue.length === 0 && active === 0) {
-    const s = snapshot(group)
-    if (s.status === 'running') s.status = s.failed.length ? 'error' : 'done'
+  if (hasWork(group)) return
+  const s = snapshot(group)
+  if (s.status === 'running' || s.status === 'paused') {
+    s.status = s.failed.length ? 'error' : 'done'
   }
+}
+
+/** 用已有缓存回填某组进度：done/bytes 与徽标（countOf）同源 */
+export function refreshBaseline(group: MediaGroupId): void {
+  const s = snapshot(group)
+  const list = entriesOf(group)
+  let done = 0
+  let bytes = 0
+  for (const e of list) {
+    const m = metaMap.get(e.path)
+    if (m && m.version === CACHE_VERSION) {
+      done += 1
+      bytes += m.size || e.size
+    }
+  }
+  s.done = done
+  s.bytes = bytes
+  s.total = list.length
+  s.bytesTotal = groupSummary(group)?.bytes ?? 0
+}
+
+/** 按组轮转取下一条任务 */
+function nextTask(): Task | null {
+  const n = GROUP_ORDER.length
+  for (let i = 0; i < n; i++) {
+    const group = GROUP_ORDER[(rrCursor + i) % n]
+    const p = pools.get(group)
+    if (p && p.queue.length) {
+      rrCursor = (rrCursor + i + 1) % n
+      return p.queue.shift() as Task
+    }
+  }
+  return null
 }
 
 async function fetchBlob(entry: MediaEntry): Promise<Blob> {
@@ -355,7 +413,10 @@ async function fetchBlob(entry: MediaEntry): Promise<Blob> {
 
 async function runTask(task: Task): Promise<void> {
   const s = snapshot(task.group)
+  const pool = poolOf(task.group)
+  inFlight.add(task.entry.path)
   try {
+    const existed = metaMap.has(task.entry.path)
     const blob = await fetchBlob(task.entry)
     const backend = await storeToBackend(task.entry, blob)
     const meta: MediaMeta = {
@@ -368,86 +429,113 @@ async function runTask(task: Task): Promise<void> {
     }
     await idbPutMeta(meta)
     remember(meta)
-    s.done += 1
-    s.bytes += meta.size
+    // 同一文件只计一次，避免重复入队后进度超过总数
+    if (!existed) {
+      s.done += 1
+      s.bytes += meta.size
+    }
     s.failed = s.failed.filter((p) => p !== task.entry.path)
   } catch (err) {
     if (task.attempts < MAX_ATTEMPTS) {
       task.attempts += 1
-      // 退避后重新入队
       await new Promise((r) => setTimeout(r, 800 * task.attempts))
-      queue.push(task)
+      pool.queue.push(task)
       return
     }
     if (!s.failed.includes(task.entry.path)) s.failed.push(task.entry.path)
     console.warn('离线下载失败', task.entry.path, err)
   } finally {
-    active -= 1
+    inFlight.delete(task.entry.path)
+    totalActive -= 1
+    pool.active -= 1
     maybeFinish(task.group)
     emit(task.group)
+    // 空出一个并发位，继续补位（组间轮转）
+    if (!paused && totalActive < CONCURRENCY) pump()
   }
 }
 
-async function pump() {
-  if (running) return
-  running = true
+function pump() {
+  if (pumping || paused) return
+  pumping = true
   try {
-    while (!paused) {
-      if (active >= CONCURRENCY) {
-        await new Promise((r) => setTimeout(r, 120))
-        continue
-      }
-      const task = queue.shift()
+    while (!paused && totalActive < CONCURRENCY) {
+      const task = nextTask()
       if (!task) break
-      active += 1
+      totalActive += 1
+      poolOf(task.group).active += 1
       void runTask(task)
     }
   } finally {
-    running = false
-    // 暂停后队列里仍有任务；恢复时再次触发
-    if (queue.length > 0 && !paused) void pump()
+    pumping = false
+  }
+}
+
+function setPaused(next: boolean) {
+  paused = next
+  for (const s of groupProgress.values()) {
+    if (next && s.status === 'running') s.status = 'paused'
+    else if (!next && s.status === 'paused') s.status = 'running'
   }
 }
 
 /** 入队一个分组中尚未缓存的条目 */
 export function startGroup(group: MediaGroupId): void {
   const s = snapshot(group)
-  const pending = entriesOf(group).filter((e) => !metaMap.has(e.path))
-  if (pending.length === 0) {
+  const pool = poolOf(group)
+  // 重新开始前丢弃本组残留任务，避免重复入队 / 「清理后又被写回」
+  pool.queue.length = 0
+  refreshBaseline(group)
+  s.failed = []
+  const pending = entriesOf(group).filter(
+    (e) => !metaMap.has(e.path) && !inFlight.has(e.path),
+  )
+  if (pending.length === 0 && !hasWork(group)) {
     s.status = 'done'
+    emit(group)
     return
   }
   s.status = 'running'
-  s.failed = []
-  for (const entry of pending) queue.push({ entry, group, attempts: 0 })
-  void pump()
+  for (const entry of pending) pool.queue.push({ entry, group, attempts: 0 })
+  // 用户显式点下载 = 恢复全局暂停
+  if (paused) setPaused(false)
+  pump()
+  emit(group)
 }
 
 export function pauseAll(): void {
-  paused = true
-  for (const s of groupProgress.values()) {
-    if (s.status === 'running') s.status = 'paused'
-  }
+  setPaused(true)
+  emit('misc')
 }
 
 export function resumeAll(): void {
-  paused = false
-  for (const s of groupProgress.values()) {
-    if (s.status === 'paused') s.status = 'running'
-  }
-  void pump()
+  setPaused(false)
+  for (const g of GROUP_ORDER) if (!hasWork(g)) maybeFinish(g)
+  pump()
+  emit('misc')
 }
 
 /** 重试某分组上次失败的条目 */
 export function retryFailed(group: MediaGroupId): void {
   const s = snapshot(group)
-  for (const path of s.failed) {
-    const entry = entryOf(path)
-    if (entry) queue.push({ entry, group, attempts: 0 })
-  }
+  const pool = poolOf(group)
+  const paths = [...s.failed]
   s.failed = []
+  for (const path of paths) {
+    const entry = entryOf(path)
+    if (entry && !inFlight.has(path) && !metaMap.has(path)) {
+      pool.queue.push({ entry, group, attempts: 0 })
+    }
+  }
+  if (!paths.length) {
+    maybeFinish(group)
+    emit(group)
+    return
+  }
   s.status = 'running'
-  void pump()
+  if (paused) setPaused(false)
+  pump()
+  emit(group)
 }
 
 export function getProgress(group: MediaGroupId): GroupProgress {
@@ -463,6 +551,9 @@ export function allGroups(): MediaGroupId[] {
 /* -------------------------------------------------------------------------- */
 
 export async function clearGroup(group: MediaGroupId): Promise<void> {
+  // 先撤掉该组还在排队的任务，否则刚清完又会被下载写回
+  const pool = poolOf(group)
+  pool.queue.length = 0
   const metas = [...metaMap.values()].filter((m) => m.group === group)
   for (const m of metas) await removeFromBackend(m)
   if (cacheApiAvailable()) {
@@ -477,6 +568,8 @@ export async function clearGroup(group: MediaGroupId): Promise<void> {
   await idbClearGroup(group)
   for (const m of metas) forget(m.path)
   groupProgress.set(group, emptyProgress(entriesOf(group).length, groupSummary(group)?.bytes ?? 0))
+  refreshBaseline(group)
+  emit(group)
 }
 
 export async function clearAll(): Promise<void> {
@@ -486,10 +579,13 @@ export async function clearAll(): Promise<void> {
     await Promise.all(keys.map((k) => cache.delete(k)))
   }
   await idbClearAll()
+  for (const p of pools.values()) p.queue.length = 0
   metaMap.clear()
   for (const g of GROUP_ORDER) {
     groupProgress.set(g, emptyProgress(entriesOf(g).length, groupSummary(g)?.bytes ?? 0))
+    refreshBaseline(g)
   }
+  emit('misc')
 }
 
 /* -------------------------------------------------------------------------- */

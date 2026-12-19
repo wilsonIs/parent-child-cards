@@ -18,7 +18,7 @@ const {
   clearEverything,
   persist,
   quota,
-  fullDownloadBlocked,
+  downloadBlocked,
 } = useMediaCache()
 
 onMounted(() => void init())
@@ -61,8 +61,9 @@ async function onPersist() {
 
 /* ---------------- 第三档：全量下载 ---------------- */
 
-const blockReason = ref({ quota: false, network: false })
-const fullBlocked = computed(() => fullDownloadBlocked(blockReason.value))
+/** 阻断原因（纯计算，不再在 computed 里写 ref） */
+const blockReason = computed(() => downloadBlocked())
+const fullBlocked = computed(() => blockReason.value.blocked)
 const confirmArmed = ref(false)
 
 const fullTotal = computed(() => {
@@ -84,8 +85,22 @@ async function onClearAll() {
   await clearEverything()
 }
 
+/** 该组是否已全部缓存（与徽标同一数据源，重启后依然成立） */
+function isFull(g: MediaGroupId): boolean {
+  const c = countOf(g)
+  return c.total > 0 && c.done >= c.total
+}
+
+const anyRunning = computed(() => DOWNLOADABLE.some((g) => progressOf(g).status === 'running'))
+const anyPaused = computed(() => DOWNLOADABLE.some((g) => progressOf(g).status === 'paused'))
+
+/**
+ * 状态文案以「真实已缓存数」为准，再叠加本次下载任务的进度状态，
+ * 避免出现「徽标 120/120、状态却写未下载」这种自相矛盾。
+ */
 function statusText(g: MediaGroupId): string {
   const s = progressOf(g)
+  if (s.failed.length && s.status !== 'running') return `有 ${s.failed.length} 条失败`
   switch (s.status) {
     case 'running':
       return s.failed.length ? `下载中 · ${s.failed.length} 条失败` : '下载中'
@@ -94,16 +109,16 @@ function statusText(g: MediaGroupId): string {
     case 'done':
       return '已完成'
     default:
-      return s.failed.length ? `有 ${s.failed.length} 条失败` : '未下载'
+      return isFull(g) ? '已完成' : '未下载'
   }
 }
 
+/** 进度条与徽标同口径：按条数，全部缓存即 100% */
 function progressPct(g: MediaGroupId): number {
-  const s = progressOf(g)
-  const denom = s.bytesTotal || s.total
-  if (!denom) return 100
-  const numer = s.bytes || s.done
-  return Math.min(100, Math.round((numer / denom) * 100))
+  const c = countOf(g)
+  if (!c.total) return 100
+  if (c.done >= c.total) return 100
+  return Math.max(0, Math.min(100, Math.round((c.done / c.total) * 100)))
 }
 </script>
 
@@ -146,7 +161,26 @@ function progressPct(g: MediaGroupId): number {
 
     <!-- 第二档：按模块下载 -->
     <div class="space-y-3">
-      <p class="text-xs font-bold text-ink-soft">第二档 · 按模块 / 合集下载</p>
+      <div class="flex items-center justify-between gap-2">
+        <p class="text-xs font-bold text-ink-soft">第二档 · 按模块 / 合集下载</p>
+        <button
+          v-if="anyRunning"
+          class="btn btn-ghost !px-3 !py-1.5 text-xs"
+          @click="pause"
+        >
+          全部暂停
+        </button>
+        <button
+          v-else-if="anyPaused"
+          class="btn btn-primary !px-3 !py-1.5 text-xs"
+          @click="resume"
+        >
+          继续全部
+        </button>
+      </div>
+      <p class="text-xs text-ink-muted">
+        多个模块可同时下载，共用一个 5 路并发池，会交替推进；暂停对全部模块生效。
+      </p>
       <div
         v-for="g in DOWNLOADABLE"
         :key="g"
@@ -174,21 +208,21 @@ function progressPct(g: MediaGroupId): number {
 
         <div class="mt-2 flex flex-wrap items-center gap-2 text-xs">
           <span class="text-ink-muted">{{ statusText(g) }}</span>
-          <template v-if="progressOf(g).status === 'running'">
-            <button class="btn btn-ghost !px-3 !py-1.5" @click="pause">暂停</button>
-          </template>
-          <template v-else-if="progressOf(g).status === 'paused'">
-            <button class="btn btn-primary !px-3 !py-1.5" @click="resume">继续</button>
-          </template>
-          <template v-else>
-            <button
-              class="btn btn-primary !px-3 !py-1.5"
-              :disabled="progressOf(g).status === 'done' && progressOf(g).failed.length === 0"
-              @click="start(g)"
-            >
-              {{ progressOf(g).failed.length ? '重新下载' : '下载此模块' }}
-            </button>
-          </template>
+          <button
+            class="btn btn-primary !px-3 !py-1.5"
+            :disabled="isFull(g) && !progressOf(g).failed.length"
+            @click="start(g)"
+          >
+            {{
+              progressOf(g).failed.length
+                ? '重新下载'
+                : isFull(g)
+                  ? '已全部缓存'
+                  : countOf(g).done > 0
+                    ? '继续下载'
+                    : '下载此模块'
+            }}
+          </button>
           <button
             v-if="progressOf(g).failed.length"
             class="btn btn-ghost !px-3 !py-1.5"
