@@ -1,0 +1,9027 @@
+{
+  "version": "v1",
+  "generatedAt": "2026-12-19T05:13:31.934Z",
+  "groups": {
+    "shell": {
+      "title": "首屏关键资源",
+      "description": "应用图标、模块封面、场景图与欢迎图，首次打开自动缓存",
+      "count": 23,
+      "bytes": 453499
+    },
+    "learn": {
+      "title": "学 · 知识卡片",
+      "description": "知识卡片封面与朗读音频",
+      "count": 120,
+      "bytes": 13144682
+    },
+    "dishes": {
+      "title": "吃 · 菜谱封面",
+      "description": "菜谱图片（无音频）",
+      "count": 90,
+      "bytes": 4266307
+    },
+    "games": {
+      "title": "玩 · 游戏封面",
+      "description": "亲子游戏图片（无音频）",
+      "count": 90,
+      "bytes": 4484439
+    },
+    "story": {
+      "title": "故事 · 封面与朗读",
+      "description": "故事封面图与故事音频；合集体量较大，可在故事页按系列分批下载",
+      "count": 551,
+      "bytes": 475446365
+    },
+    "poem": {
+      "title": "古诗蒙学 · 朗读",
+      "description": "唐诗 / 宋词 / 诗经 / 楚辞 / 蒙学朗读音频",
+      "count": 887,
+      "bytes": 242752320
+    },
+    "voices": {
+      "title": "配音音色",
+      "description": "故事剧场角色音色（wav）",
+      "count": 13,
+      "bytes": 10836214
+    },
+    "themed": {
+      "title": "系列封面",
+      "description": "故事系列主题封面",
+      "count": 10,
+      "bytes": 1132865
+    },
+    "misc": {
+      "title": "未引用素材",
+      "description": "构建残留或设计图源，不参与离线下载",
+      "count": 9,
+      "bytes": 1378685
+    }
+  },
+  "entries": [
+    {
+      "path": "assets/audio/learn_001.mp3",
+      "size": 185904,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_002.mp3",
+      "size": 182448,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_003.mp3",
+      "size": 171504,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_004.mp3",
+      "size": 180288,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_005.mp3",
+      "size": 172080,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_006.mp3",
+      "size": 196416,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_007.mp3",
+      "size": 186192,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_008.mp3",
+      "size": 165168,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_009.mp3",
+      "size": 175392,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_010.mp3",
+      "size": 167472,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_011.mp3",
+      "size": 148752,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_012.mp3",
+      "size": 145584,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_013.mp3",
+      "size": 153072,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_014.mp3",
+      "size": 183600,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_015.mp3",
+      "size": 175248,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_016.mp3",
+      "size": 156240,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_017.mp3",
+      "size": 167616,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_018.mp3",
+      "size": 166896,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_019.mp3",
+      "size": 172656,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_020.mp3",
+      "size": 167904,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_021.mp3",
+      "size": 167904,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_022.mp3",
+      "size": 183600,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_023.mp3",
+      "size": 187056,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_024.mp3",
+      "size": 167616,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_025.mp3",
+      "size": 197856,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_026.mp3",
+      "size": 184752,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_027.mp3",
+      "size": 187056,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_028.mp3",
+      "size": 178272,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_029.mp3",
+      "size": 179424,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_030.mp3",
+      "size": 179424,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_031.mp3",
+      "size": 177840,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_032.mp3",
+      "size": 162288,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_033.mp3",
+      "size": 159552,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_034.mp3",
+      "size": 167616,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_035.mp3",
+      "size": 152784,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_036.mp3",
+      "size": 171648,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_037.mp3",
+      "size": 159552,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_038.mp3",
+      "size": 168624,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_039.mp3",
+      "size": 138096,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_040.mp3",
+      "size": 166320,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_041.mp3",
+      "size": 158112,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_042.mp3",
+      "size": 159696,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_043.mp3",
+      "size": 164880,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_044.mp3",
+      "size": 136368,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_045.mp3",
+      "size": 169056,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_046.mp3",
+      "size": 163872,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_047.mp3",
+      "size": 153648,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_048.mp3",
+      "size": 167616,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_049.mp3",
+      "size": 146304,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_050.mp3",
+      "size": 149184,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_051.mp3",
+      "size": 166176,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_052.mp3",
+      "size": 160560,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_053.mp3",
+      "size": 165744,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_054.mp3",
+      "size": 167904,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_055.mp3",
+      "size": 172368,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_056.mp3",
+      "size": 172080,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_057.mp3",
+      "size": 169200,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_058.mp3",
+      "size": 162432,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_059.mp3",
+      "size": 157536,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/learn_060.mp3",
+      "size": 161712,
+      "group": "learn"
+    },
+    {
+      "path": "assets/audio/poem_001.mp3",
+      "size": 69120,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_002.mp3",
+      "size": 72864,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_003.mp3",
+      "size": 72720,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_004.mp3",
+      "size": 70704,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_005.mp3",
+      "size": 68832,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_006.mp3",
+      "size": 68256,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_007.mp3",
+      "size": 70848,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_008.mp3",
+      "size": 92880,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_009.mp3",
+      "size": 71136,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_010.mp3",
+      "size": 70128,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_011.mp3",
+      "size": 67536,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_012.mp3",
+      "size": 83520,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_013.mp3",
+      "size": 73152,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_014.mp3",
+      "size": 69408,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_015.mp3",
+      "size": 70560,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_016.mp3",
+      "size": 87120,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_017.mp3",
+      "size": 74160,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_018.mp3",
+      "size": 70848,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_019.mp3",
+      "size": 70272,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_020.mp3",
+      "size": 71424,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_021.mp3",
+      "size": 76608,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_022.mp3",
+      "size": 74304,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_023.mp3",
+      "size": 69264,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_024.mp3",
+      "size": 73728,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_025.mp3",
+      "size": 72000,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_026.mp3",
+      "size": 97344,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_027.mp3",
+      "size": 89280,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_028.mp3",
+      "size": 71424,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_029.mp3",
+      "size": 72000,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_030.mp3",
+      "size": 90432,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_031.mp3",
+      "size": 84672,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_032.mp3",
+      "size": 86112,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_033.mp3",
+      "size": 92592,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_034.mp3",
+      "size": 83664,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_035.mp3",
+      "size": 85968,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_036.mp3",
+      "size": 84960,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_037.mp3",
+      "size": 91440,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_038.mp3",
+      "size": 84528,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_039.mp3",
+      "size": 111168,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_040.mp3",
+      "size": 86112,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_041.mp3",
+      "size": 104688,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_042.mp3",
+      "size": 86400,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_043.mp3",
+      "size": 85536,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_044.mp3",
+      "size": 83520,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_045.mp3",
+      "size": 85680,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_046.mp3",
+      "size": 88416,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_047.mp3",
+      "size": 89136,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_048.mp3",
+      "size": 85824,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_049.mp3",
+      "size": 89856,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_050.mp3",
+      "size": 87264,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_051.mp3",
+      "size": 88992,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_052.mp3",
+      "size": 86112,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_053.mp3",
+      "size": 91152,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_054.mp3",
+      "size": 117360,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_055.mp3",
+      "size": 83952,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_056.mp3",
+      "size": 94032,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_057.mp3",
+      "size": 83520,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_058.mp3",
+      "size": 84528,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_059.mp3",
+      "size": 86256,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_060.mp3",
+      "size": 83088,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_061.mp3",
+      "size": 85536,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_062.mp3",
+      "size": 86256,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_063.mp3",
+      "size": 80928,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_064.mp3",
+      "size": 86400,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_065.mp3",
+      "size": 83232,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_066.mp3",
+      "size": 91008,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_067.mp3",
+      "size": 90000,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_068.mp3",
+      "size": 87120,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_069.mp3",
+      "size": 105120,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_070.mp3",
+      "size": 82800,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_071.mp3",
+      "size": 93024,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_072.mp3",
+      "size": 85680,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_073.mp3",
+      "size": 85680,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_074.mp3",
+      "size": 84384,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_075.mp3",
+      "size": 85680,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_076.mp3",
+      "size": 86688,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_077.mp3",
+      "size": 84528,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_078.mp3",
+      "size": 82224,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_079.mp3",
+      "size": 82224,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_080.mp3",
+      "size": 79920,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_081.mp3",
+      "size": 127008,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_082.mp3",
+      "size": 124416,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_083.mp3",
+      "size": 120240,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_084.mp3",
+      "size": 122544,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_085.mp3",
+      "size": 118224,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_086.mp3",
+      "size": 121680,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_087.mp3",
+      "size": 119952,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_088.mp3",
+      "size": 128880,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_089.mp3",
+      "size": 120528,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_090.mp3",
+      "size": 120528,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_091.mp3",
+      "size": 146592,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_092.mp3",
+      "size": 126864,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_093.mp3",
+      "size": 128736,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_094.mp3",
+      "size": 128448,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_095.mp3",
+      "size": 127728,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_096.mp3",
+      "size": 124848,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_097.mp3",
+      "size": 124848,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_098.mp3",
+      "size": 122400,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_099.mp3",
+      "size": 138528,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_100.mp3",
+      "size": 119664,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_101.mp3",
+      "size": 122256,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_102.mp3",
+      "size": 119232,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_103.mp3",
+      "size": 123408,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_104.mp3",
+      "size": 119232,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_105.mp3",
+      "size": 119088,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_106.mp3",
+      "size": 114768,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_107.mp3",
+      "size": 119376,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_108.mp3",
+      "size": 120240,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_109.mp3",
+      "size": 120816,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_110.mp3",
+      "size": 129312,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_111.mp3",
+      "size": 120816,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_112.mp3",
+      "size": 120240,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_113.mp3",
+      "size": 130320,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_114.mp3",
+      "size": 136512,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_115.mp3",
+      "size": 121392,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_116.mp3",
+      "size": 116784,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_117.mp3",
+      "size": 117648,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_118.mp3",
+      "size": 119664,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_119.mp3",
+      "size": 119232,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_120.mp3",
+      "size": 120672,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_121.mp3",
+      "size": 130032,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_122.mp3",
+      "size": 129744,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_123.mp3",
+      "size": 142992,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_124.mp3",
+      "size": 120528,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_125.mp3",
+      "size": 136944,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_126.mp3",
+      "size": 124128,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_127.mp3",
+      "size": 119952,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_128.mp3",
+      "size": 124848,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_129.mp3",
+      "size": 130176,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_130.mp3",
+      "size": 145440,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_131.mp3",
+      "size": 126432,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_132.mp3",
+      "size": 119952,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_133.mp3",
+      "size": 129744,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_134.mp3",
+      "size": 125856,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_135.mp3",
+      "size": 130608,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_136.mp3",
+      "size": 119520,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_137.mp3",
+      "size": 129456,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_138.mp3",
+      "size": 119232,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_139.mp3",
+      "size": 117648,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_140.mp3",
+      "size": 124992,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_141.mp3",
+      "size": 123408,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_142.mp3",
+      "size": 120816,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_143.mp3",
+      "size": 123264,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_144.mp3",
+      "size": 129456,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_145.mp3",
+      "size": 118944,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_146.mp3",
+      "size": 121248,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_147.mp3",
+      "size": 121680,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_148.mp3",
+      "size": 126288,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_149.mp3",
+      "size": 122832,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_150.mp3",
+      "size": 131184,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_151.mp3",
+      "size": 131328,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_152.mp3",
+      "size": 129024,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_153.mp3",
+      "size": 121536,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_154.mp3",
+      "size": 121536,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_155.mp3",
+      "size": 120384,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_156.mp3",
+      "size": 123840,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_157.mp3",
+      "size": 128448,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_158.mp3",
+      "size": 157104,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_159.mp3",
+      "size": 129456,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_160.mp3",
+      "size": 127152,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_161.mp3",
+      "size": 171936,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_162.mp3",
+      "size": 154656,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_163.mp3",
+      "size": 153360,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_164.mp3",
+      "size": 147024,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_165.mp3",
+      "size": 158688,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_166.mp3",
+      "size": 177552,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_167.mp3",
+      "size": 150768,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_168.mp3",
+      "size": 146736,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_169.mp3",
+      "size": 160128,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_170.mp3",
+      "size": 166896,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_171.mp3",
+      "size": 161856,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_172.mp3",
+      "size": 177552,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_173.mp3",
+      "size": 180720,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_174.mp3",
+      "size": 159552,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_175.mp3",
+      "size": 160992,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_176.mp3",
+      "size": 160848,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_177.mp3",
+      "size": 142848,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_178.mp3",
+      "size": 147312,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_179.mp3",
+      "size": 146016,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_180.mp3",
+      "size": 146304,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_181.mp3",
+      "size": 163440,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_182.mp3",
+      "size": 152784,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_183.mp3",
+      "size": 152640,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_184.mp3",
+      "size": 182304,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_185.mp3",
+      "size": 154656,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_186.mp3",
+      "size": 153216,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_187.mp3",
+      "size": 144432,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_188.mp3",
+      "size": 144288,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_189.mp3",
+      "size": 155232,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_190.mp3",
+      "size": 144864,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_191.mp3",
+      "size": 165456,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_192.mp3",
+      "size": 164448,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_193.mp3",
+      "size": 161424,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_194.mp3",
+      "size": 157824,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_195.mp3",
+      "size": 162576,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_196.mp3",
+      "size": 165888,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_197.mp3",
+      "size": 149184,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_198.mp3",
+      "size": 163728,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_199.mp3",
+      "size": 146448,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_200.mp3",
+      "size": 161856,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_201.mp3",
+      "size": 158976,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_202.mp3",
+      "size": 150048,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_203.mp3",
+      "size": 148752,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_204.mp3",
+      "size": 150480,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_205.mp3",
+      "size": 147888,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_206.mp3",
+      "size": 154656,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_207.mp3",
+      "size": 154080,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_208.mp3",
+      "size": 178128,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_209.mp3",
+      "size": 153072,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_210.mp3",
+      "size": 148608,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_211.mp3",
+      "size": 152496,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_212.mp3",
+      "size": 147312,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_213.mp3",
+      "size": 150624,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_214.mp3",
+      "size": 318096,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_215.mp3",
+      "size": 158688,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_216.mp3",
+      "size": 161856,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_217.mp3",
+      "size": 190224,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_218.mp3",
+      "size": 94464,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_219.mp3",
+      "size": 219744,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_220.mp3",
+      "size": 188064,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_221.mp3",
+      "size": 338256,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_222.mp3",
+      "size": 206208,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_223.mp3",
+      "size": 215712,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_224.mp3",
+      "size": 95904,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_225.mp3",
+      "size": 219888,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_226.mp3",
+      "size": 220752,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_227.mp3",
+      "size": 136512,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_228.mp3",
+      "size": 125712,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_229.mp3",
+      "size": 309024,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_230.mp3",
+      "size": 189936,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_231.mp3",
+      "size": 169776,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_232.mp3",
+      "size": 131616,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_233.mp3",
+      "size": 222624,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_234.mp3",
+      "size": 200736,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_235.mp3",
+      "size": 119376,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_236.mp3",
+      "size": 315072,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_237.mp3",
+      "size": 123408,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_238.mp3",
+      "size": 121824,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_239.mp3",
+      "size": 168192,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_240.mp3",
+      "size": 279936,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_241.mp3",
+      "size": 128592,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_242.mp3",
+      "size": 127872,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_243.mp3",
+      "size": 123984,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_244.mp3",
+      "size": 147024,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_245.mp3",
+      "size": 132048,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_246.mp3",
+      "size": 127440,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_247.mp3",
+      "size": 154800,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_248.mp3",
+      "size": 147456,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_249.mp3",
+      "size": 153504,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_250.mp3",
+      "size": 1941840,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_251.mp3",
+      "size": 1467936,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_252.mp3",
+      "size": 298224,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_253.mp3",
+      "size": 337392,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_254.mp3",
+      "size": 324720,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_255.mp3",
+      "size": 269280,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_256.mp3",
+      "size": 456768,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_257.mp3",
+      "size": 695664,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_258.mp3",
+      "size": 135360,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_259.mp3",
+      "size": 826992,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_260.mp3",
+      "size": 462096,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_261.mp3",
+      "size": 307152,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_262.mp3",
+      "size": 185184,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_263.mp3",
+      "size": 300528,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_264.mp3",
+      "size": 191520,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_265.mp3",
+      "size": 388944,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_266.mp3",
+      "size": 431568,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_267.mp3",
+      "size": 565344,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_268.mp3",
+      "size": 646272,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_269.mp3",
+      "size": 363456,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_270.mp3",
+      "size": 151488,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_271.mp3",
+      "size": 116064,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_272.mp3",
+      "size": 77328,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_273.mp3",
+      "size": 1044864,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_274.mp3",
+      "size": 343728,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_275.mp3",
+      "size": 484992,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_276.mp3",
+      "size": 527328,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_277.mp3",
+      "size": 85248,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_278.mp3",
+      "size": 98496,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_279.mp3",
+      "size": 130896,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_280.mp3",
+      "size": 133344,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_281.mp3",
+      "size": 329760,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_282.mp3",
+      "size": 101952,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_283.mp3",
+      "size": 83376,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_284.mp3",
+      "size": 336816,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_285.mp3",
+      "size": 483120,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_286.mp3",
+      "size": 514080,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_287.mp3",
+      "size": 99216,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_288.mp3",
+      "size": 97056,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_289.mp3",
+      "size": 98640,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_290.mp3",
+      "size": 273024,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_291.mp3",
+      "size": 257760,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_292.mp3",
+      "size": 286848,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_293.mp3",
+      "size": 509472,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_294.mp3",
+      "size": 91728,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_295.mp3",
+      "size": 204048,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_296.mp3",
+      "size": 225216,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_297.mp3",
+      "size": 397728,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_298.mp3",
+      "size": 726048,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_299.mp3",
+      "size": 101232,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_300.mp3",
+      "size": 98928,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_301.mp3",
+      "size": 100368,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_302.mp3",
+      "size": 99216,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_303.mp3",
+      "size": 186336,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_304.mp3",
+      "size": 69120,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_305.mp3",
+      "size": 207360,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_306.mp3",
+      "size": 451872,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_307.mp3",
+      "size": 538848,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_308.mp3",
+      "size": 429552,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_309.mp3",
+      "size": 335520,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_310.mp3",
+      "size": 122544,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_311.mp3",
+      "size": 148032,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_312.mp3",
+      "size": 119952,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_313.mp3",
+      "size": 94608,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_314.mp3",
+      "size": 461808,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_315.mp3",
+      "size": 82800,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_316.mp3",
+      "size": 82224,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_317.mp3",
+      "size": 81216,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_318.mp3",
+      "size": 80640,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_319.mp3",
+      "size": 81216,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_320.mp3",
+      "size": 82368,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_321.mp3",
+      "size": 3600000,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_322.mp3",
+      "size": 1496016,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_323.mp3",
+      "size": 1807200,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_324.mp3",
+      "size": 23760,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_325.mp3",
+      "size": 25488,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_326.mp3",
+      "size": 233136,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_327.mp3",
+      "size": 201168,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_328.mp3",
+      "size": 186048,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_329.mp3",
+      "size": 148320,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_330.mp3",
+      "size": 135504,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_331.mp3",
+      "size": 147168,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_332.mp3",
+      "size": 146016,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_333.mp3",
+      "size": 151056,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_334.mp3",
+      "size": 269712,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_335.mp3",
+      "size": 145008,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_336.mp3",
+      "size": 107280,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_337.mp3",
+      "size": 145872,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_338.mp3",
+      "size": 158688,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_339.mp3",
+      "size": 235872,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_340.mp3",
+      "size": 167040,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_341.mp3",
+      "size": 109152,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_342.mp3",
+      "size": 194688,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_343.mp3",
+      "size": 148752,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_344.mp3",
+      "size": 210816,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_345.mp3",
+      "size": 139968,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_346.mp3",
+      "size": 128880,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_347.mp3",
+      "size": 150048,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_348.mp3",
+      "size": 140112,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_349.mp3",
+      "size": 157104,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_350.mp3",
+      "size": 81072,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_351.mp3",
+      "size": 323856,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_352.mp3",
+      "size": 183600,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_353.mp3",
+      "size": 270432,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_354.mp3",
+      "size": 281088,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_355.mp3",
+      "size": 171504,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_356.mp3",
+      "size": 233424,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_357.mp3",
+      "size": 190656,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_358.mp3",
+      "size": 184320,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_359.mp3",
+      "size": 189504,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_360.mp3",
+      "size": 511344,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_361.mp3",
+      "size": 107280,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_362.mp3",
+      "size": 196992,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_363.mp3",
+      "size": 211680,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_364.mp3",
+      "size": 264240,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_365.mp3",
+      "size": 247680,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_366.mp3",
+      "size": 221472,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_367.mp3",
+      "size": 148032,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_368.mp3",
+      "size": 149328,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_369.mp3",
+      "size": 109440,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_370.mp3",
+      "size": 169632,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_371.mp3",
+      "size": 207792,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_372.mp3",
+      "size": 285264,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_373.mp3",
+      "size": 270720,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_374.mp3",
+      "size": 105840,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_375.mp3",
+      "size": 232704,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_376.mp3",
+      "size": 149040,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_377.mp3",
+      "size": 146016,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_378.mp3",
+      "size": 210528,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_379.mp3",
+      "size": 302832,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_380.mp3",
+      "size": 304416,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_381.mp3",
+      "size": 144720,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_382.mp3",
+      "size": 305136,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_383.mp3",
+      "size": 641520,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_384.mp3",
+      "size": 192960,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_385.mp3",
+      "size": 147456,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_386.mp3",
+      "size": 120528,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_387.mp3",
+      "size": 200016,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_388.mp3",
+      "size": 148032,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_389.mp3",
+      "size": 146304,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_390.mp3",
+      "size": 313920,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_391.mp3",
+      "size": 195696,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_392.mp3",
+      "size": 96912,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_393.mp3",
+      "size": 215568,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_394.mp3",
+      "size": 215856,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_395.mp3",
+      "size": 229824,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_396.mp3",
+      "size": 202752,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_397.mp3",
+      "size": 113328,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_398.mp3",
+      "size": 147312,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_399.mp3",
+      "size": 148896,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_400.mp3",
+      "size": 182160,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_401.mp3",
+      "size": 268272,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_402.mp3",
+      "size": 190368,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_403.mp3",
+      "size": 323136,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_404.mp3",
+      "size": 152496,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_405.mp3",
+      "size": 147312,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_406.mp3",
+      "size": 111024,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_407.mp3",
+      "size": 218592,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_408.mp3",
+      "size": 148464,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_409.mp3",
+      "size": 103968,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_410.mp3",
+      "size": 106128,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_411.mp3",
+      "size": 109440,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_412.mp3",
+      "size": 133344,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_413.mp3",
+      "size": 168336,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_414.mp3",
+      "size": 109152,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_415.mp3",
+      "size": 145872,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_416.mp3",
+      "size": 142848,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_417.mp3",
+      "size": 146016,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_418.mp3",
+      "size": 152352,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_419.mp3",
+      "size": 149040,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_420.mp3",
+      "size": 273744,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_421.mp3",
+      "size": 148752,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_422.mp3",
+      "size": 170496,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_423.mp3",
+      "size": 128448,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_424.mp3",
+      "size": 123696,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_425.mp3",
+      "size": 149040,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_426.mp3",
+      "size": 290304,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_427.mp3",
+      "size": 150336,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_428.mp3",
+      "size": 83808,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_429.mp3",
+      "size": 146448,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_430.mp3",
+      "size": 185184,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_431.mp3",
+      "size": 203328,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_432.mp3",
+      "size": 131760,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_433.mp3",
+      "size": 203472,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_434.mp3",
+      "size": 271584,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_435.mp3",
+      "size": 268272,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_436.mp3",
+      "size": 96192,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_437.mp3",
+      "size": 369072,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_438.mp3",
+      "size": 267984,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_439.mp3",
+      "size": 271152,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_440.mp3",
+      "size": 263808,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_441.mp3",
+      "size": 183456,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_442.mp3",
+      "size": 141840,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_443.mp3",
+      "size": 216144,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_444.mp3",
+      "size": 217296,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_445.mp3",
+      "size": 111888,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_446.mp3",
+      "size": 241776,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_447.mp3",
+      "size": 92880,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_448.mp3",
+      "size": 148896,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_449.mp3",
+      "size": 242784,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_450.mp3",
+      "size": 269712,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_451.mp3",
+      "size": 180720,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_452.mp3",
+      "size": 147744,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_453.mp3",
+      "size": 339264,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_454.mp3",
+      "size": 280800,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_455.mp3",
+      "size": 150480,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_456.mp3",
+      "size": 398016,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_457.mp3",
+      "size": 206208,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_458.mp3",
+      "size": 192240,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_459.mp3",
+      "size": 110592,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_460.mp3",
+      "size": 117648,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_461.mp3",
+      "size": 146736,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_462.mp3",
+      "size": 146880,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_463.mp3",
+      "size": 144144,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_464.mp3",
+      "size": 142560,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_465.mp3",
+      "size": 107424,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_466.mp3",
+      "size": 142128,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_467.mp3",
+      "size": 115920,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_468.mp3",
+      "size": 169488,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_469.mp3",
+      "size": 104832,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_470.mp3",
+      "size": 208080,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_471.mp3",
+      "size": 153504,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_472.mp3",
+      "size": 137088,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_473.mp3",
+      "size": 148752,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_474.mp3",
+      "size": 155808,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_475.mp3",
+      "size": 145152,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_476.mp3",
+      "size": 188352,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_477.mp3",
+      "size": 271296,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_478.mp3",
+      "size": 185328,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_479.mp3",
+      "size": 965088,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_480.mp3",
+      "size": 231696,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_481.mp3",
+      "size": 510480,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_482.mp3",
+      "size": 205488,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_483.mp3",
+      "size": 112320,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_484.mp3",
+      "size": 154800,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_485.mp3",
+      "size": 105120,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_486.mp3",
+      "size": 279216,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_487.mp3",
+      "size": 280224,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_488.mp3",
+      "size": 234000,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_489.mp3",
+      "size": 351360,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_490.mp3",
+      "size": 387072,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_491.mp3",
+      "size": 397584,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_492.mp3",
+      "size": 533376,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_493.mp3",
+      "size": 520992,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_494.mp3",
+      "size": 301824,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_495.mp3",
+      "size": 190368,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_496.mp3",
+      "size": 198000,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_497.mp3",
+      "size": 337104,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_498.mp3",
+      "size": 273168,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_499.mp3",
+      "size": 186480,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_500.mp3",
+      "size": 208656,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_501.mp3",
+      "size": 189360,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_502.mp3",
+      "size": 520704,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_503.mp3",
+      "size": 516384,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_504.mp3",
+      "size": 351792,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_505.mp3",
+      "size": 270288,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_506.mp3",
+      "size": 205056,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_507.mp3",
+      "size": 181296,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_508.mp3",
+      "size": 249696,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_509.mp3",
+      "size": 205632,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_510.mp3",
+      "size": 148464,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_511.mp3",
+      "size": 267984,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_512.mp3",
+      "size": 230112,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_513.mp3",
+      "size": 207648,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_514.mp3",
+      "size": 569664,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_515.mp3",
+      "size": 348336,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_516.mp3",
+      "size": 682272,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_517.mp3",
+      "size": 995184,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_518.mp3",
+      "size": 673200,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_519.mp3",
+      "size": 587232,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_520.mp3",
+      "size": 495216,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_521.mp3",
+      "size": 393264,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_522.mp3",
+      "size": 686736,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_523.mp3",
+      "size": 528624,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_524.mp3",
+      "size": 522432,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_525.mp3",
+      "size": 381600,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_526.mp3",
+      "size": 207072,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_527.mp3",
+      "size": 351792,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_528.mp3",
+      "size": 598896,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_529.mp3",
+      "size": 352080,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_530.mp3",
+      "size": 339552,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_531.mp3",
+      "size": 149184,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_532.mp3",
+      "size": 530208,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_533.mp3",
+      "size": 221328,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_534.mp3",
+      "size": 751392,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_535.mp3",
+      "size": 402480,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_536.mp3",
+      "size": 435168,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_537.mp3",
+      "size": 362304,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_538.mp3",
+      "size": 209520,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_539.mp3",
+      "size": 279936,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_540.mp3",
+      "size": 188640,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_541.mp3",
+      "size": 190368,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_542.mp3",
+      "size": 400752,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_543.mp3",
+      "size": 358704,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_544.mp3",
+      "size": 140832,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_545.mp3",
+      "size": 749952,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_546.mp3",
+      "size": 144144,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_547.mp3",
+      "size": 458064,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_548.mp3",
+      "size": 358560,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_549.mp3",
+      "size": 205632,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_550.mp3",
+      "size": 331488,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_551.mp3",
+      "size": 189504,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_552.mp3",
+      "size": 227232,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_553.mp3",
+      "size": 185040,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_554.mp3",
+      "size": 350784,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_555.mp3",
+      "size": 274176,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_556.mp3",
+      "size": 189360,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_557.mp3",
+      "size": 208656,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_558.mp3",
+      "size": 143136,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_559.mp3",
+      "size": 201456,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_560.mp3",
+      "size": 612288,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_561.mp3",
+      "size": 592992,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_562.mp3",
+      "size": 574704,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_563.mp3",
+      "size": 226512,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_564.mp3",
+      "size": 271440,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_565.mp3",
+      "size": 266976,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_566.mp3",
+      "size": 1000944,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_567.mp3",
+      "size": 230544,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_568.mp3",
+      "size": 275472,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_569.mp3",
+      "size": 445824,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_570.mp3",
+      "size": 789984,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_571.mp3",
+      "size": 352224,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_572.mp3",
+      "size": 368640,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_573.mp3",
+      "size": 342720,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_574.mp3",
+      "size": 265824,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_575.mp3",
+      "size": 624096,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_576.mp3",
+      "size": 173376,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_577.mp3",
+      "size": 581472,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_578.mp3",
+      "size": 531792,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_579.mp3",
+      "size": 683568,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_580.mp3",
+      "size": 717840,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_581.mp3",
+      "size": 1187136,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_582.mp3",
+      "size": 1170576,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_583.mp3",
+      "size": 858528,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_584.mp3",
+      "size": 697392,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_585.mp3",
+      "size": 712224,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_586.mp3",
+      "size": 769968,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_587.mp3",
+      "size": 509760,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_588.mp3",
+      "size": 523296,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_589.mp3",
+      "size": 672768,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_590.mp3",
+      "size": 437328,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_591.mp3",
+      "size": 106848,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_592.mp3",
+      "size": 109728,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_593.mp3",
+      "size": 68832,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_594.mp3",
+      "size": 170208,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_595.mp3",
+      "size": 94608,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_596.mp3",
+      "size": 104112,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_597.mp3",
+      "size": 125856,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_598.mp3",
+      "size": 174240,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_599.mp3",
+      "size": 162720,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_600.mp3",
+      "size": 106128,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_601.mp3",
+      "size": 174096,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_602.mp3",
+      "size": 104400,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_603.mp3",
+      "size": 101088,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_604.mp3",
+      "size": 94752,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_605.mp3",
+      "size": 156528,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_606.mp3",
+      "size": 81792,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_607.mp3",
+      "size": 185328,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_608.mp3",
+      "size": 165456,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_609.mp3",
+      "size": 145440,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_610.mp3",
+      "size": 92448,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_611.mp3",
+      "size": 135216,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_612.mp3",
+      "size": 146448,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_613.mp3",
+      "size": 151920,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_614.mp3",
+      "size": 107856,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_615.mp3",
+      "size": 336240,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_616.mp3",
+      "size": 254736,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_617.mp3",
+      "size": 114048,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_618.mp3",
+      "size": 107136,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_619.mp3",
+      "size": 107856,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_620.mp3",
+      "size": 82224,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_621.mp3",
+      "size": 95616,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_622.mp3",
+      "size": 327600,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_623.mp3",
+      "size": 290448,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_624.mp3",
+      "size": 694944,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_625.mp3",
+      "size": 1273104,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_626.mp3",
+      "size": 248544,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_627.mp3",
+      "size": 252432,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_628.mp3",
+      "size": 258048,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_629.mp3",
+      "size": 571248,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_630.mp3",
+      "size": 410832,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_631.mp3",
+      "size": 183888,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_632.mp3",
+      "size": 183600,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_633.mp3",
+      "size": 218448,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_634.mp3",
+      "size": 219888,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_635.mp3",
+      "size": 177408,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_636.mp3",
+      "size": 253008,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_637.mp3",
+      "size": 357984,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_638.mp3",
+      "size": 250848,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_639.mp3",
+      "size": 250272,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_640.mp3",
+      "size": 274608,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_641.mp3",
+      "size": 207936,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_642.mp3",
+      "size": 220176,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_643.mp3",
+      "size": 212400,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_644.mp3",
+      "size": 146880,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_645.mp3",
+      "size": 143712,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_646.mp3",
+      "size": 150768,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_647.mp3",
+      "size": 150768,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_648.mp3",
+      "size": 160848,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_649.mp3",
+      "size": 161280,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_650.mp3",
+      "size": 140832,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_651.mp3",
+      "size": 141264,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_652.mp3",
+      "size": 138240,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_653.mp3",
+      "size": 144144,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_654.mp3",
+      "size": 160992,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_655.mp3",
+      "size": 156816,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_656.mp3",
+      "size": 140256,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_657.mp3",
+      "size": 164736,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_658.mp3",
+      "size": 164736,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_659.mp3",
+      "size": 163008,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_660.mp3",
+      "size": 166032,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_661.mp3",
+      "size": 122112,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_662.mp3",
+      "size": 119232,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_663.mp3",
+      "size": 121248,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_664.mp3",
+      "size": 122688,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_665.mp3",
+      "size": 122688,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_666.mp3",
+      "size": 359568,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_667.mp3",
+      "size": 133632,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_668.mp3",
+      "size": 134928,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_669.mp3",
+      "size": 134208,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_670.mp3",
+      "size": 137520,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_671.mp3",
+      "size": 136080,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_672.mp3",
+      "size": 133920,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_673.mp3",
+      "size": 135216,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_674.mp3",
+      "size": 134640,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_675.mp3",
+      "size": 136224,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_676.mp3",
+      "size": 276768,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_677.mp3",
+      "size": 85392,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_678.mp3",
+      "size": 84096,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_679.mp3",
+      "size": 84528,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_680.mp3",
+      "size": 144000,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_681.mp3",
+      "size": 184320,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_682.mp3",
+      "size": 178416,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_683.mp3",
+      "size": 273600,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_684.mp3",
+      "size": 141840,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_685.mp3",
+      "size": 123264,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_686.mp3",
+      "size": 162144,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_687.mp3",
+      "size": 162144,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_688.mp3",
+      "size": 160992,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_689.mp3",
+      "size": 155088,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_690.mp3",
+      "size": 161136,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_691.mp3",
+      "size": 162864,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_692.mp3",
+      "size": 159840,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_693.mp3",
+      "size": 163440,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_694.mp3",
+      "size": 171504,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_695.mp3",
+      "size": 170928,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_696.mp3",
+      "size": 226224,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_697.mp3",
+      "size": 158976,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_698.mp3",
+      "size": 251712,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_699.mp3",
+      "size": 123264,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_700.mp3",
+      "size": 138960,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_701.mp3",
+      "size": 162864,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_702.mp3",
+      "size": 258912,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_703.mp3",
+      "size": 138528,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_704.mp3",
+      "size": 147024,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_705.mp3",
+      "size": 118800,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_706.mp3",
+      "size": 269568,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_707.mp3",
+      "size": 268848,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_708.mp3",
+      "size": 270864,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_709.mp3",
+      "size": 267120,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_710.mp3",
+      "size": 259920,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_711.mp3",
+      "size": 257472,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_712.mp3",
+      "size": 260352,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_713.mp3",
+      "size": 256608,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_714.mp3",
+      "size": 257040,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_715.mp3",
+      "size": 243936,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_716.mp3",
+      "size": 272160,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_717.mp3",
+      "size": 238032,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_718.mp3",
+      "size": 224352,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_719.mp3",
+      "size": 221760,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_720.mp3",
+      "size": 221616,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_721.mp3",
+      "size": 258336,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_722.mp3",
+      "size": 261792,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_723.mp3",
+      "size": 279648,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_724.mp3",
+      "size": 233424,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_725.mp3",
+      "size": 254160,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_726.mp3",
+      "size": 245952,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_727.mp3",
+      "size": 124416,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_728.mp3",
+      "size": 166320,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_729.mp3",
+      "size": 153936,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_730.mp3",
+      "size": 260064,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_731.mp3",
+      "size": 244656,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_732.mp3",
+      "size": 258768,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_733.mp3",
+      "size": 149472,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_734.mp3",
+      "size": 135792,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_735.mp3",
+      "size": 121536,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_736.mp3",
+      "size": 130896,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_737.mp3",
+      "size": 151056,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_738.mp3",
+      "size": 72864,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_739.mp3",
+      "size": 74736,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_740.mp3",
+      "size": 73728,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_741.mp3",
+      "size": 249264,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_742.mp3",
+      "size": 250128,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_743.mp3",
+      "size": 258912,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_744.mp3",
+      "size": 243936,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_745.mp3",
+      "size": 252432,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_746.mp3",
+      "size": 254736,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_747.mp3",
+      "size": 258336,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_748.mp3",
+      "size": 276624,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_749.mp3",
+      "size": 223632,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_750.mp3",
+      "size": 267264,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_751.mp3",
+      "size": 201024,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_752.mp3",
+      "size": 255456,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_753.mp3",
+      "size": 129744,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_754.mp3",
+      "size": 129600,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_755.mp3",
+      "size": 128736,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_756.mp3",
+      "size": 129312,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_757.mp3",
+      "size": 242640,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_758.mp3",
+      "size": 148320,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_759.mp3",
+      "size": 199296,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_760.mp3",
+      "size": 139104,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_761.mp3",
+      "size": 136656,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_762.mp3",
+      "size": 145872,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_763.mp3",
+      "size": 141696,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_764.mp3",
+      "size": 142848,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_765.mp3",
+      "size": 118656,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_766.mp3",
+      "size": 117648,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_767.mp3",
+      "size": 125424,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_768.mp3",
+      "size": 124416,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_769.mp3",
+      "size": 124992,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_770.mp3",
+      "size": 124128,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_771.mp3",
+      "size": 124992,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_772.mp3",
+      "size": 124848,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_773.mp3",
+      "size": 315216,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_774.mp3",
+      "size": 162432,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_775.mp3",
+      "size": 183168,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_776.mp3",
+      "size": 172224,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_777.mp3",
+      "size": 267120,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_778.mp3",
+      "size": 260208,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_779.mp3",
+      "size": 141264,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_780.mp3",
+      "size": 274176,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_781.mp3",
+      "size": 261360,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_782.mp3",
+      "size": 112320,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_783.mp3",
+      "size": 270864,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_784.mp3",
+      "size": 280656,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_785.mp3",
+      "size": 283680,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_786.mp3",
+      "size": 288864,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_787.mp3",
+      "size": 281952,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_788.mp3",
+      "size": 289440,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_789.mp3",
+      "size": 272448,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_790.mp3",
+      "size": 234432,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_791.mp3",
+      "size": 286992,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_792.mp3",
+      "size": 266832,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_793.mp3",
+      "size": 263376,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_794.mp3",
+      "size": 359424,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_795.mp3",
+      "size": 278352,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_796.mp3",
+      "size": 291600,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_797.mp3",
+      "size": 273600,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_798.mp3",
+      "size": 276768,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_799.mp3",
+      "size": 213840,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_800.mp3",
+      "size": 210240,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_801.mp3",
+      "size": 274752,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_802.mp3",
+      "size": 278352,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_803.mp3",
+      "size": 296064,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_804.mp3",
+      "size": 315216,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_805.mp3",
+      "size": 244368,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_806.mp3",
+      "size": 250992,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_807.mp3",
+      "size": 249264,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_808.mp3",
+      "size": 248544,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_809.mp3",
+      "size": 247968,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_810.mp3",
+      "size": 245232,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_811.mp3",
+      "size": 251856,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_812.mp3",
+      "size": 254592,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_813.mp3",
+      "size": 269856,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_814.mp3",
+      "size": 274896,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_815.mp3",
+      "size": 262944,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_816.mp3",
+      "size": 253152,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_817.mp3",
+      "size": 247824,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_818.mp3",
+      "size": 249696,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_819.mp3",
+      "size": 247536,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_820.mp3",
+      "size": 249264,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_821.mp3",
+      "size": 246384,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_822.mp3",
+      "size": 283824,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_823.mp3",
+      "size": 3600000,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_824.mp3",
+      "size": 192672,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_825.mp3",
+      "size": 186624,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_826.mp3",
+      "size": 453600,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_827.mp3",
+      "size": 476208,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_828.mp3",
+      "size": 334368,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_829.mp3",
+      "size": 322272,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_830.mp3",
+      "size": 300816,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_831.mp3",
+      "size": 236880,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_832.mp3",
+      "size": 377712,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_833.mp3",
+      "size": 264096,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_834.mp3",
+      "size": 77904,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_835.mp3",
+      "size": 3600000,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_836.mp3",
+      "size": 1296000,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_837.mp3",
+      "size": 833616,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_838.mp3",
+      "size": 984384,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_839.mp3",
+      "size": 1189872,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_840.mp3",
+      "size": 964656,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_841.mp3",
+      "size": 943488,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_842.mp3",
+      "size": 1132416,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_843.mp3",
+      "size": 405648,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_844.mp3",
+      "size": 1632960,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_845.mp3",
+      "size": 2539440,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_846.mp3",
+      "size": 725472,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_847.mp3",
+      "size": 490752,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_848.mp3",
+      "size": 3600000,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_849.mp3",
+      "size": 3132720,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_850.mp3",
+      "size": 2430288,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_851.mp3",
+      "size": 1131408,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_852.mp3",
+      "size": 466848,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_853.mp3",
+      "size": 517968,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_854.mp3",
+      "size": 1173744,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_855.mp3",
+      "size": 1052928,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_856.mp3",
+      "size": 254736,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_857.mp3",
+      "size": 1016928,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_858.mp3",
+      "size": 607968,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_859.mp3",
+      "size": 1427328,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_860.mp3",
+      "size": 2377152,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_861.mp3",
+      "size": 291024,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_862.mp3",
+      "size": 460944,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_863.mp3",
+      "size": 344448,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_864.mp3",
+      "size": 460080,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_865.mp3",
+      "size": 379872,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_866.mp3",
+      "size": 287856,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_867.mp3",
+      "size": 371952,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_868.mp3",
+      "size": 424224,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_869.mp3",
+      "size": 464400,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_870.mp3",
+      "size": 1033056,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_871.mp3",
+      "size": 993312,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_872.mp3",
+      "size": 874512,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_873.mp3",
+      "size": 994608,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_874.mp3",
+      "size": 911664,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_875.mp3",
+      "size": 916272,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_876.mp3",
+      "size": 961056,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_877.mp3",
+      "size": 873936,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_878.mp3",
+      "size": 1000512,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_879.mp3",
+      "size": 556992,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_880.mp3",
+      "size": 519840,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_881.mp3",
+      "size": 565488,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_882.mp3",
+      "size": 509616,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_883.mp3",
+      "size": 482544,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_884.mp3",
+      "size": 520704,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_885.mp3",
+      "size": 619200,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_886.mp3",
+      "size": 582336,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/poem_887.mp3",
+      "size": 667584,
+      "group": "poem"
+    },
+    {
+      "path": "assets/audio/story_001.mp3",
+      "size": 1239710,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_002.mp3",
+      "size": 1146923,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_003.mp3",
+      "size": 1122263,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_004.mp3",
+      "size": 1345453,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_005.mp3",
+      "size": 1184539,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_006.mp3",
+      "size": 1273564,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_007.mp3",
+      "size": 1143995,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_008.mp3",
+      "size": 1141069,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_009.mp3",
+      "size": 1277319,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_010.mp3",
+      "size": 1040757,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_011.mp3",
+      "size": 398304,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_012.mp3",
+      "size": 358560,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_013.mp3",
+      "size": 357264,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_014.mp3",
+      "size": 1431543,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_015.mp3",
+      "size": 1549412,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_016.mp3",
+      "size": 526176,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_017.mp3",
+      "size": 420524,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_018.mp3",
+      "size": 461852,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_019.mp3",
+      "size": 400172,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_020.mp3",
+      "size": 442844,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_021.mp3",
+      "size": 1138978,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_022.mp3",
+      "size": 4684111,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_023.mp3",
+      "size": 467568,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_024.mp3",
+      "size": 416060,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_025.mp3",
+      "size": 442700,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_026.mp3",
+      "size": 1235108,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_027.mp3",
+      "size": 1161546,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_028.mp3",
+      "size": 347904,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_029.mp3",
+      "size": 434156,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_030.mp3",
+      "size": 408812,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_031.mp3",
+      "size": 1140235,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_032.mp3",
+      "size": 1265623,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_033.mp3",
+      "size": 1177852,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_034.mp3",
+      "size": 1257682,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_035.mp3",
+      "size": 1194570,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_036.mp3",
+      "size": 1478364,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_037.mp3",
+      "size": 1427373,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_038.mp3",
+      "size": 1251412,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_039.mp3",
+      "size": 1281505,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_040.mp3",
+      "size": 1173672,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_041.mp3",
+      "size": 1240961,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_042.mp3",
+      "size": 375264,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_043.mp3",
+      "size": 375120,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_044.mp3",
+      "size": 1272725,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_045.mp3",
+      "size": 391824,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_046.mp3",
+      "size": 1206269,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_047.mp3",
+      "size": 1525590,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_048.mp3",
+      "size": 441792,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_049.mp3",
+      "size": 1219644,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_050.mp3",
+      "size": 486860,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_051.mp3",
+      "size": 394412,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_052.mp3",
+      "size": 445104,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_053.mp3",
+      "size": 1138979,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_054.mp3",
+      "size": 1294457,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_055.mp3",
+      "size": 402476,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_056.mp3",
+      "size": 1215047,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_057.mp3",
+      "size": 454940,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_058.mp3",
+      "size": 1287769,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_059.mp3",
+      "size": 1234272,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_060.mp3",
+      "size": 418316,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_061.mp3",
+      "size": 7074838,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_062.mp3",
+      "size": 5692647,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_063.mp3",
+      "size": 6434106,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_064.mp3",
+      "size": 4915243,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_065.mp3",
+      "size": 3438175,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_066.mp3",
+      "size": 3416441,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_067.mp3",
+      "size": 4977936,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_068.mp3",
+      "size": 3107987,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_069.mp3",
+      "size": 3801799,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_070.mp3",
+      "size": 3411843,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_071.mp3",
+      "size": 2839657,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_072.mp3",
+      "size": 2993048,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_073.mp3",
+      "size": 3237136,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_074.mp3",
+      "size": 2463076,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_075.mp3",
+      "size": 2065179,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_076.mp3",
+      "size": 2385754,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_077.mp3",
+      "size": 2092764,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_078.mp3",
+      "size": 3386348,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_079.mp3",
+      "size": 1664774,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_080.mp3",
+      "size": 516672,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_081.mp3",
+      "size": 528624,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_082.mp3",
+      "size": 493776,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_083.mp3",
+      "size": 484272,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_084.mp3",
+      "size": 1449104,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_085.mp3",
+      "size": 1407309,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_086.mp3",
+      "size": 531260,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_087.mp3",
+      "size": 489740,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_088.mp3",
+      "size": 1442413,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_089.mp3",
+      "size": 1446178,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_090.mp3",
+      "size": 509804,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_091.mp3",
+      "size": 506204,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_092.mp3",
+      "size": 491040,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_093.mp3",
+      "size": 512828,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_094.mp3",
+      "size": 1268541,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_095.mp3",
+      "size": 1332490,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_096.mp3",
+      "size": 472032,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_097.mp3",
+      "size": 463148,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_098.mp3",
+      "size": 483020,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_099.mp3",
+      "size": 428876,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_100.mp3",
+      "size": 1245559,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_101.mp3",
+      "size": 423500,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_102.mp3",
+      "size": 505916,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_103.mp3",
+      "size": 390116,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_104.mp3",
+      "size": 473760,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_105.mp3",
+      "size": 1262694,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_106.mp3",
+      "size": 519020,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_107.mp3",
+      "size": 1411071,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_108.mp3",
+      "size": 494352,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_109.mp3",
+      "size": 1001891,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_110.mp3",
+      "size": 952151,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_111.mp3",
+      "size": 952154,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_112.mp3",
+      "size": 332784,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_113.mp3",
+      "size": 1452451,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_114.mp3",
+      "size": 822168,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_115.mp3",
+      "size": 1120173,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_116.mp3",
+      "size": 365468,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_117.mp3",
+      "size": 2149189,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_118.mp3",
+      "size": 1943971,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_119.mp3",
+      "size": 863712,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_120.mp3",
+      "size": 797040,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_121.mp3",
+      "size": 799200,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_122.mp3",
+      "size": 768240,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_123.mp3",
+      "size": 745920,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_124.mp3",
+      "size": 699984,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_125.mp3",
+      "size": 793008,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_126.mp3",
+      "size": 757296,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_127.mp3",
+      "size": 787392,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_128.mp3",
+      "size": 739152,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_129.mp3",
+      "size": 759312,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_130.mp3",
+      "size": 790416,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_131.mp3",
+      "size": 722880,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_132.mp3",
+      "size": 773280,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_133.mp3",
+      "size": 1899662,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_134.mp3",
+      "size": 2169659,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_135.mp3",
+      "size": 2406641,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_136.mp3",
+      "size": 2358993,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_137.mp3",
+      "size": 2410823,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_138.mp3",
+      "size": 2628581,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_139.mp3",
+      "size": 2166736,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_140.mp3",
+      "size": 1985758,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_141.mp3",
+      "size": 2080632,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_142.mp3",
+      "size": 2235695,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_143.mp3",
+      "size": 2094427,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_144.mp3",
+      "size": 1844910,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_145.mp3",
+      "size": 2013761,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_146.mp3",
+      "size": 1973219,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_147.mp3",
+      "size": 1857439,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_148.mp3",
+      "size": 1846577,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_149.mp3",
+      "size": 1783467,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_150.mp3",
+      "size": 1848671,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_151.mp3",
+      "size": 2731811,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_152.mp3",
+      "size": 2773187,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_153.mp3",
+      "size": 2707157,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_154.mp3",
+      "size": 2808716,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_155.mp3",
+      "size": 2918646,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_156.mp3",
+      "size": 2661184,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_157.mp3",
+      "size": 2834630,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_158.mp3",
+      "size": 2846331,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_159.mp3",
+      "size": 2673292,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_160.mp3",
+      "size": 2836722,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_161.mp3",
+      "size": 2803282,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_162.mp3",
+      "size": 3023551,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_163.mp3",
+      "size": 2674554,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_164.mp3",
+      "size": 1964858,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_165.mp3",
+      "size": 2206859,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_166.mp3",
+      "size": 2381564,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_167.mp3",
+      "size": 2137895,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_168.mp3",
+      "size": 2344789,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_169.mp3",
+      "size": 2206023,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_170.mp3",
+      "size": 1875840,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_171.mp3",
+      "size": 2045521,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_172.mp3",
+      "size": 2448017,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_173.mp3",
+      "size": 2312600,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_174.mp3",
+      "size": 2288775,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_175.mp3",
+      "size": 2361925,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_176.mp3",
+      "size": 2171755,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_177.mp3",
+      "size": 767852,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_178.mp3",
+      "size": 1939367,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_179.mp3",
+      "size": 2071440,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_180.mp3",
+      "size": 629756,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_181.mp3",
+      "size": 2034663,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_182.mp3",
+      "size": 2197672,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_183.mp3",
+      "size": 2203941,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_184.mp3",
+      "size": 2285861,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_185.mp3",
+      "size": 2176774,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_186.mp3",
+      "size": 2439670,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_187.mp3",
+      "size": 1946478,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_188.mp3",
+      "size": 2310521,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_189.mp3",
+      "size": 2667876,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_190.mp3",
+      "size": 2183043,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_191.mp3",
+      "size": 2255350,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_192.mp3",
+      "size": 2335598,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_193.mp3",
+      "size": 2099452,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_194.mp3",
+      "size": 2049714,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_195.mp3",
+      "size": 2025891,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_196.mp3",
+      "size": 1480872,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_197.mp3",
+      "size": 1752963,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_198.mp3",
+      "size": 1322047,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_199.mp3",
+      "size": 1524758,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_200.mp3",
+      "size": 1290283,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_201.mp3",
+      "size": 1495918,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_202.mp3",
+      "size": 1464154,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_203.mp3",
+      "size": 1460392,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_204.mp3",
+      "size": 1418178,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_205.mp3",
+      "size": 1397280,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_206.mp3",
+      "size": 1500098,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_207.mp3",
+      "size": 1399788,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_208.mp3",
+      "size": 1388085,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_209.mp3",
+      "size": 1459556,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_210.mp3",
+      "size": 1436568,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_211.mp3",
+      "size": 1309509,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_212.mp3",
+      "size": 1524340,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_213.mp3",
+      "size": 1584526,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_214.mp3",
+      "size": 1460810,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_215.mp3",
+      "size": 1292372,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_216.mp3",
+      "size": 1379726,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_217.mp3",
+      "size": 1392265,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_218.mp3",
+      "size": 1571987,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_219.mp3",
+      "size": 1821091,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_220.mp3",
+      "size": 1556105,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_221.mp3",
+      "size": 1541894,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_222.mp3",
+      "size": 1426119,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_223.mp3",
+      "size": 1353812,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_224.mp3",
+      "size": 1740425,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_225.mp3",
+      "size": 1254338,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_226.mp3",
+      "size": 1564464,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_227.mp3",
+      "size": 1791416,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_228.mp3",
+      "size": 1559030,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_229.mp3",
+      "size": 1511801,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_230.mp3",
+      "size": 1651817,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_231.mp3",
+      "size": 1482962,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_232.mp3",
+      "size": 1473349,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_233.mp3",
+      "size": 1595393,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_234.mp3",
+      "size": 1447435,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_235.mp3",
+      "size": 1520578,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_236.mp3",
+      "size": 1480454,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_237.mp3",
+      "size": 1774697,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_238.mp3",
+      "size": 1493829,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_239.mp3",
+      "size": 1494665,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_240.mp3",
+      "size": 1326227,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_241.mp3",
+      "size": 1444092,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_242.mp3",
+      "size": 1635935,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_243.mp3",
+      "size": 1418178,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_244.mp3",
+      "size": 1477528,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_245.mp3",
+      "size": 1365097,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_246.mp3",
+      "size": 1445345,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_247.mp3",
+      "size": 1446599,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_248.mp3",
+      "size": 1467079,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_249.mp3",
+      "size": 1472931,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_250.mp3",
+      "size": 1532281,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_251.mp3",
+      "size": 1464154,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_252.mp3",
+      "size": 1487559,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_253.mp3",
+      "size": 1699047,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_254.mp3",
+      "size": 1527265,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_255.mp3",
+      "size": 1705734,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_256.mp3",
+      "size": 1699047,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_257.mp3",
+      "size": 1624232,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_258.mp3",
+      "size": 1332914,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_259.mp3",
+      "size": 1263533,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_260.mp3",
+      "size": 1286103,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_261.mp3",
+      "size": 1318286,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_262.mp3",
+      "size": 1100529,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_263.mp3",
+      "size": 1426537,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_264.mp3",
+      "size": 1574495,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_265.mp3",
+      "size": 1378472,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_266.mp3",
+      "size": 1299478,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_267.mp3",
+      "size": 1727886,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_268.mp3",
+      "size": 1223827,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_269.mp3",
+      "size": 1528937,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_270.mp3",
+      "size": 1552761,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_271.mp3",
+      "size": 1304075,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_272.mp3",
+      "size": 1184121,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_273.mp3",
+      "size": 1138981,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_274.mp3",
+      "size": 1443256,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_275.mp3",
+      "size": 1261443,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_276.mp3",
+      "size": 1111396,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_277.mp3",
+      "size": 1473767,
+      "group": "story"
+    },
+    {
+      "path": "assets/audio/story_278.mp3",
+      "size": 1292790,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_001.jpg",
+      "size": 134235,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_002.jpg",
+      "size": 135820,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_003.jpg",
+      "size": 128260,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_004.jpg",
+      "size": 136155,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_005.jpg",
+      "size": 138877,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_006.jpg",
+      "size": 149881,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_007.jpg",
+      "size": 122562,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_008.jpg",
+      "size": 113975,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_009.jpg",
+      "size": 142866,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_010.jpg",
+      "size": 134075,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_011.jpg",
+      "size": 146519,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_012.jpg",
+      "size": 178648,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_013.jpg",
+      "size": 164880,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_014.jpg",
+      "size": 136340,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_015.jpg",
+      "size": 146618,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_016.jpg",
+      "size": 130140,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_017.jpg",
+      "size": 103061,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_018.jpg",
+      "size": 154388,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_019.jpg",
+      "size": 170982,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_020.jpg",
+      "size": 128973,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_021.jpg",
+      "size": 121475,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_022.jpg",
+      "size": 186947,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_024.jpg",
+      "size": 135844,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_025.jpg",
+      "size": 143349,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_026.jpg",
+      "size": 128881,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_027.jpg",
+      "size": 138888,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_028.jpg",
+      "size": 144060,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_029.jpg",
+      "size": 148853,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_030.jpg",
+      "size": 129989,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_031.jpg",
+      "size": 145924,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_032.jpg",
+      "size": 168894,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_033.jpg",
+      "size": 145953,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_034.jpg",
+      "size": 138450,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_035.jpg",
+      "size": 136148,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_036.jpg",
+      "size": 117995,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_037.jpg",
+      "size": 178288,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_038.jpg",
+      "size": 115904,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_039.jpg",
+      "size": 171524,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_040.jpg",
+      "size": 163378,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_041.jpg",
+      "size": 135275,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_042.jpg",
+      "size": 137651,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_043.jpg",
+      "size": 145355,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_044.jpg",
+      "size": 154283,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_045.jpg",
+      "size": 196491,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_046.jpg",
+      "size": 135708,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_047.jpg",
+      "size": 129470,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_048.jpg",
+      "size": 143310,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_049.jpg",
+      "size": 142087,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_050.jpg",
+      "size": 120120,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_051.jpg",
+      "size": 132617,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_052.jpg",
+      "size": 159740,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_053.jpg",
+      "size": 135027,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_054.jpg",
+      "size": 123729,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_055.jpg",
+      "size": 148509,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_056.jpg",
+      "size": 162156,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_057.jpg",
+      "size": 140840,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_058.jpg",
+      "size": 124779,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_059.jpg",
+      "size": 158190,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_060.jpg",
+      "size": 109250,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_061.jpg",
+      "size": 158501,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_062.jpg",
+      "size": 209008,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_063.jpg",
+      "size": 192663,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_064.jpg",
+      "size": 155377,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_065.jpg",
+      "size": 145264,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_066.jpg",
+      "size": 172572,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_067.jpg",
+      "size": 158260,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_068.jpg",
+      "size": 140352,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_069.jpg",
+      "size": 153877,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_070.jpg",
+      "size": 175729,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_071.jpg",
+      "size": 124100,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_072.jpg",
+      "size": 154864,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_073.jpg",
+      "size": 160481,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_074.jpg",
+      "size": 175902,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_075.jpg",
+      "size": 179720,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_076.jpg",
+      "size": 147886,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_077.jpg",
+      "size": 169932,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_078.jpg",
+      "size": 165342,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_079.jpg",
+      "size": 180538,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_084.jpg",
+      "size": 159077,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_085.jpg",
+      "size": 157111,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_086.jpg",
+      "size": 137145,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_087.jpg",
+      "size": 153368,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_088.jpg",
+      "size": 153607,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_089.jpg",
+      "size": 117685,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_090.jpg",
+      "size": 183974,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_091.jpg",
+      "size": 134821,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_092.jpg",
+      "size": 177958,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_093.jpg",
+      "size": 131951,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_094.jpg",
+      "size": 148455,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_095.jpg",
+      "size": 148192,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_096.jpg",
+      "size": 105503,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_097.jpg",
+      "size": 178568,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_098.jpg",
+      "size": 159948,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_099.jpg",
+      "size": 151519,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_100.jpg",
+      "size": 159747,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_101.jpg",
+      "size": 116836,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_102.jpg",
+      "size": 155362,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_103.jpg",
+      "size": 111359,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_104.jpg",
+      "size": 183743,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_105.jpg",
+      "size": 135426,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_106.jpg",
+      "size": 128952,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_107.jpg",
+      "size": 135927,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_108.jpg",
+      "size": 138810,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_109.jpg",
+      "size": 127957,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_110.jpg",
+      "size": 140692,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_111.jpg",
+      "size": 169772,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_112.jpg",
+      "size": 140840,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_113.jpg",
+      "size": 120777,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_114.jpg",
+      "size": 147914,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_115.jpg",
+      "size": 127642,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_116.jpg",
+      "size": 148155,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_117.jpg",
+      "size": 152689,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_118.jpg",
+      "size": 156376,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_119.jpg",
+      "size": 148178,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_120.jpg",
+      "size": 151343,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_121.jpg",
+      "size": 136664,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_122.jpg",
+      "size": 156297,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_123.jpg",
+      "size": 190278,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_124.jpg",
+      "size": 174202,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_125.jpg",
+      "size": 155651,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_126.jpg",
+      "size": 152479,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_127.jpg",
+      "size": 130951,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_128.jpg",
+      "size": 140334,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_129.jpg",
+      "size": 169475,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_130.jpg",
+      "size": 134582,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_131.jpg",
+      "size": 183039,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_132.jpg",
+      "size": 169567,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_133.jpg",
+      "size": 144334,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_134.jpg",
+      "size": 159719,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_135.jpg",
+      "size": 161880,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_136.jpg",
+      "size": 170094,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_137.jpg",
+      "size": 140766,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_138.jpg",
+      "size": 147434,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_139.jpg",
+      "size": 163505,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_140.jpg",
+      "size": 157607,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_141.jpg",
+      "size": 155348,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_142.jpg",
+      "size": 165432,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_143.jpg",
+      "size": 166524,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_144.jpg",
+      "size": 161932,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_145.jpg",
+      "size": 154825,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_146.jpg",
+      "size": 129575,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_147.jpg",
+      "size": 138159,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_148.jpg",
+      "size": 175125,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_149.jpg",
+      "size": 135156,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_150.jpg",
+      "size": 152732,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_151.jpg",
+      "size": 151755,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_152.jpg",
+      "size": 129074,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_153.jpg",
+      "size": 120779,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_154.jpg",
+      "size": 153104,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_155.jpg",
+      "size": 153095,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_156.jpg",
+      "size": 157257,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_157.jpg",
+      "size": 140917,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_158.jpg",
+      "size": 151071,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_159.jpg",
+      "size": 177349,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_160.jpg",
+      "size": 155428,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_161.jpg",
+      "size": 193963,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_162.jpg",
+      "size": 136688,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_163.jpg",
+      "size": 128942,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_164.jpg",
+      "size": 125072,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_165.jpg",
+      "size": 203815,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_166.jpg",
+      "size": 157751,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_167.jpg",
+      "size": 163660,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_168.jpg",
+      "size": 159697,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_169.jpg",
+      "size": 165900,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_170.jpg",
+      "size": 111026,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_171.jpg",
+      "size": 146873,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_172.jpg",
+      "size": 168013,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_173.jpg",
+      "size": 149315,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_174.jpg",
+      "size": 140996,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_175.jpg",
+      "size": 153361,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_176.jpg",
+      "size": 148724,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_177.jpg",
+      "size": 168887,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_178.jpg",
+      "size": 178499,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_179.jpg",
+      "size": 211315,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_180.jpg",
+      "size": 159933,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_181.jpg",
+      "size": 135564,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_182.jpg",
+      "size": 198434,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_183.jpg",
+      "size": 176832,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_184.jpg",
+      "size": 214617,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_185.jpg",
+      "size": 157514,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_186.jpg",
+      "size": 158429,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_187.jpg",
+      "size": 171733,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_188.jpg",
+      "size": 121643,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_189.jpg",
+      "size": 181492,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_190.jpg",
+      "size": 154533,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_191.jpg",
+      "size": 200274,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_192.jpg",
+      "size": 158270,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_193.jpg",
+      "size": 175703,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_194.jpg",
+      "size": 137778,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_195.jpg",
+      "size": 179822,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_196.jpg",
+      "size": 178441,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_197.jpg",
+      "size": 126689,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_198.jpg",
+      "size": 149658,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_199.jpg",
+      "size": 147955,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_200.jpg",
+      "size": 136564,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_201.jpg",
+      "size": 190555,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_202.jpg",
+      "size": 133661,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_203.jpg",
+      "size": 136030,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_204.jpg",
+      "size": 145518,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_205.jpg",
+      "size": 139239,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_206.jpg",
+      "size": 119958,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_207.jpg",
+      "size": 121363,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_208.jpg",
+      "size": 179686,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_209.jpg",
+      "size": 140390,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_210.jpg",
+      "size": 134667,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_211.jpg",
+      "size": 145989,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_212.jpg",
+      "size": 131493,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_213.jpg",
+      "size": 135085,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_214.jpg",
+      "size": 148895,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_215.jpg",
+      "size": 143060,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_216.jpg",
+      "size": 144345,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_217.jpg",
+      "size": 134441,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_218.jpg",
+      "size": 118943,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_219.jpg",
+      "size": 143094,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_220.jpg",
+      "size": 154992,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_221.jpg",
+      "size": 147312,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_222.jpg",
+      "size": 152061,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_223.jpg",
+      "size": 158488,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_224.jpg",
+      "size": 148474,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_225.jpg",
+      "size": 166288,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_226.jpg",
+      "size": 168015,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_227.jpg",
+      "size": 140782,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_228.jpg",
+      "size": 162148,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_229.jpg",
+      "size": 139221,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_230.jpg",
+      "size": 136835,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_231.jpg",
+      "size": 164916,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_232.jpg",
+      "size": 148017,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_233.jpg",
+      "size": 152336,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_234.jpg",
+      "size": 142720,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_235.jpg",
+      "size": 171225,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_236.jpg",
+      "size": 155280,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_237.jpg",
+      "size": 159703,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_238.jpg",
+      "size": 164758,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_239.jpg",
+      "size": 134824,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_240.jpg",
+      "size": 172026,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_241.jpg",
+      "size": 139817,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_242.jpg",
+      "size": 153704,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_243.jpg",
+      "size": 128022,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_244.jpg",
+      "size": 116221,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_245.jpg",
+      "size": 142000,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_246.jpg",
+      "size": 127907,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_247.jpg",
+      "size": 149217,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_248.jpg",
+      "size": 154954,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_249.jpg",
+      "size": 196693,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_250.jpg",
+      "size": 144748,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_251.jpg",
+      "size": 139678,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_252.jpg",
+      "size": 157040,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_253.jpg",
+      "size": 188425,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_254.jpg",
+      "size": 156682,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_255.jpg",
+      "size": 171483,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_256.jpg",
+      "size": 151620,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_257.jpg",
+      "size": 175465,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_258.jpg",
+      "size": 132744,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_259.jpg",
+      "size": 190927,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_260.jpg",
+      "size": 156550,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_261.jpg",
+      "size": 115409,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_262.jpg",
+      "size": 158360,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_263.jpg",
+      "size": 165016,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_264.jpg",
+      "size": 131067,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_265.jpg",
+      "size": 156530,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_266.jpg",
+      "size": 134785,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_267.jpg",
+      "size": 145514,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_268.jpg",
+      "size": 162341,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_269.jpg",
+      "size": 118090,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_270.jpg",
+      "size": 154191,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_271.jpg",
+      "size": 143559,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_272.jpg",
+      "size": 123944,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_273.jpg",
+      "size": 132102,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_274.jpg",
+      "size": 179304,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_275.jpg",
+      "size": 152547,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_276.jpg",
+      "size": 157895,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_277.jpg",
+      "size": 140172,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/ai/story_278.jpg",
+      "size": 155889,
+      "group": "story"
+    },
+    {
+      "path": "assets/covers/cover_103.jpg",
+      "size": 103739,
+      "group": "misc"
+    },
+    {
+      "path": "assets/covers/cover_11.jpg",
+      "size": 89842,
+      "group": "misc"
+    },
+    {
+      "path": "assets/covers/cover_120.jpg",
+      "size": 97295,
+      "group": "misc"
+    },
+    {
+      "path": "assets/covers/cover_23962.jpg",
+      "size": 27049,
+      "group": "misc"
+    },
+    {
+      "path": "assets/covers/cover_500.jpg",
+      "size": 51040,
+      "group": "misc"
+    },
+    {
+      "path": "assets/covers/cover_521.jpg",
+      "size": 58919,
+      "group": "misc"
+    },
+    {
+      "path": "assets/covers/cover_55.jpg",
+      "size": 83902,
+      "group": "misc"
+    },
+    {
+      "path": "assets/covers/cover_74.jpg",
+      "size": 73644,
+      "group": "misc"
+    },
+    {
+      "path": "assets/covers/dishes/dish_001.jpg",
+      "size": 95310,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_002.jpg",
+      "size": 87223,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_003.jpg",
+      "size": 86281,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_004.jpg",
+      "size": 96118,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_005.jpg",
+      "size": 78258,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_006.jpg",
+      "size": 77708,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_007.jpg",
+      "size": 101196,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_008.jpg",
+      "size": 97454,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_009.jpg",
+      "size": 89009,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_010.jpg",
+      "size": 87521,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_011.jpg",
+      "size": 28268,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_012.jpg",
+      "size": 40480,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_013.jpg",
+      "size": 35322,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_014.jpg",
+      "size": 46748,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_015.jpg",
+      "size": 42379,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_016.jpg",
+      "size": 50016,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_017.jpg",
+      "size": 39209,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_018.jpg",
+      "size": 41313,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_019.jpg",
+      "size": 39950,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_020.jpg",
+      "size": 33460,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_021.jpg",
+      "size": 41451,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_022.jpg",
+      "size": 32864,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_023.jpg",
+      "size": 36955,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_024.jpg",
+      "size": 42460,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_025.jpg",
+      "size": 33568,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_026.jpg",
+      "size": 46277,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_027.jpg",
+      "size": 39643,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_028.jpg",
+      "size": 31170,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_029.jpg",
+      "size": 33701,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_030.jpg",
+      "size": 38376,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_031.jpg",
+      "size": 50610,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_032.jpg",
+      "size": 46819,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_033.jpg",
+      "size": 36068,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_034.jpg",
+      "size": 39120,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_035.jpg",
+      "size": 47453,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_036.jpg",
+      "size": 45479,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_037.jpg",
+      "size": 49756,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_038.jpg",
+      "size": 55701,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_039.jpg",
+      "size": 30601,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_040.jpg",
+      "size": 41314,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_041.jpg",
+      "size": 39202,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_042.jpg",
+      "size": 39859,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_043.jpg",
+      "size": 32510,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_044.jpg",
+      "size": 49533,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_045.jpg",
+      "size": 37313,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_046.jpg",
+      "size": 45903,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_047.jpg",
+      "size": 57794,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_048.jpg",
+      "size": 35866,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_049.jpg",
+      "size": 55520,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_050.jpg",
+      "size": 34143,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_051.jpg",
+      "size": 42362,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_052.jpg",
+      "size": 37375,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_053.jpg",
+      "size": 35274,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_054.jpg",
+      "size": 28204,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_055.jpg",
+      "size": 44381,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_056.jpg",
+      "size": 51140,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_057.jpg",
+      "size": 41599,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_058.jpg",
+      "size": 41685,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_059.jpg",
+      "size": 43920,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_060.jpg",
+      "size": 32213,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_061.jpg",
+      "size": 47005,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_062.jpg",
+      "size": 50331,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_063.jpg",
+      "size": 33930,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_064.jpg",
+      "size": 35533,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_065.jpg",
+      "size": 48658,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_066.jpg",
+      "size": 47637,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_067.jpg",
+      "size": 43192,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_068.jpg",
+      "size": 40230,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_069.jpg",
+      "size": 41988,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_070.jpg",
+      "size": 50431,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_071.jpg",
+      "size": 62326,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_072.jpg",
+      "size": 41360,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_073.jpg",
+      "size": 43554,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_074.jpg",
+      "size": 38781,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_075.jpg",
+      "size": 48918,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_076.jpg",
+      "size": 35745,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_077.jpg",
+      "size": 52977,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_078.jpg",
+      "size": 40459,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_079.jpg",
+      "size": 45645,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_080.jpg",
+      "size": 47675,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_081.jpg",
+      "size": 51664,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_082.jpg",
+      "size": 40700,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_083.jpg",
+      "size": 51723,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_084.jpg",
+      "size": 37253,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_085.jpg",
+      "size": 36227,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_086.jpg",
+      "size": 38845,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_087.jpg",
+      "size": 40728,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_088.jpg",
+      "size": 44308,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_089.jpg",
+      "size": 41433,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/dishes/dish_090.jpg",
+      "size": 48646,
+      "group": "dishes"
+    },
+    {
+      "path": "assets/covers/games/game_bedtime_001.jpg",
+      "size": 50516,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_bedtime_002.jpg",
+      "size": 48937,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_bedtime_003.jpg",
+      "size": 44925,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_bedtime_004.jpg",
+      "size": 34600,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_001.jpg",
+      "size": 61032,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_002.jpg",
+      "size": 72113,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_003.jpg",
+      "size": 55730,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_004.jpg",
+      "size": 51190,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_005.jpg",
+      "size": 41689,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_006.jpg",
+      "size": 43643,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_007.jpg",
+      "size": 43290,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_008.jpg",
+      "size": 52501,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_009.jpg",
+      "size": 59127,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_010.jpg",
+      "size": 37454,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_011.jpg",
+      "size": 43685,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_012.jpg",
+      "size": 48641,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_013.jpg",
+      "size": 50165,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_014.jpg",
+      "size": 38893,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_015.jpg",
+      "size": 36458,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_016.jpg",
+      "size": 48874,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_017.jpg",
+      "size": 51287,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_018.jpg",
+      "size": 43383,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_019.jpg",
+      "size": 53119,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_home_020.jpg",
+      "size": 57864,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_indoor_001.jpg",
+      "size": 39471,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_indoor_002.jpg",
+      "size": 48054,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_indoor_003.jpg",
+      "size": 44319,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_indoor_004.jpg",
+      "size": 35277,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_001.jpg",
+      "size": 53053,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_002.jpg",
+      "size": 64846,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_003.jpg",
+      "size": 71354,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_004.jpg",
+      "size": 55438,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_005.jpg",
+      "size": 33101,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_006.jpg",
+      "size": 49676,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_007.jpg",
+      "size": 45286,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_008.jpg",
+      "size": 57637,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_009.jpg",
+      "size": 48518,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_010.jpg",
+      "size": 50227,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_011.jpg",
+      "size": 47658,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_012.jpg",
+      "size": 53932,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_013.jpg",
+      "size": 54302,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_014.jpg",
+      "size": 45500,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_015.jpg",
+      "size": 48507,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_016.jpg",
+      "size": 68831,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_017.jpg",
+      "size": 59895,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_018.jpg",
+      "size": 63433,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_019.jpg",
+      "size": 57500,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_020.jpg",
+      "size": 68562,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_021.jpg",
+      "size": 55838,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_022.jpg",
+      "size": 55860,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_023.jpg",
+      "size": 51915,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_024.jpg",
+      "size": 60395,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_025.jpg",
+      "size": 73837,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_026.jpg",
+      "size": 52724,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_outdoor_027.jpg",
+      "size": 70934,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_party_001.jpg",
+      "size": 49314,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_party_002.jpg",
+      "size": 48549,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_party_003.jpg",
+      "size": 35352,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_party_004.jpg",
+      "size": 46151,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_party_005.jpg",
+      "size": 48325,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_party_006.jpg",
+      "size": 77795,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_party_007.jpg",
+      "size": 78401,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_party_008.jpg",
+      "size": 40592,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_party_009.jpg",
+      "size": 37100,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_party_010.jpg",
+      "size": 49396,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_public_001.jpg",
+      "size": 47450,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_public_002.jpg",
+      "size": 57793,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_public_003.jpg",
+      "size": 53234,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_quiet_003.jpg",
+      "size": 35486,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_quiet_004.jpg",
+      "size": 39513,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_quiet_005.jpg",
+      "size": 44658,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_quiet_006.jpg",
+      "size": 46238,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_quiet_007.jpg",
+      "size": 51676,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_quiet_008.jpg",
+      "size": 36974,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_trip_001.jpg",
+      "size": 64403,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_trip_002.jpg",
+      "size": 45372,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_trip_003.jpg",
+      "size": 48667,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_trip_004.jpg",
+      "size": 60254,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_verbal_001.jpg",
+      "size": 60389,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_verbal_002.jpg",
+      "size": 42443,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_verbal_003.jpg",
+      "size": 30586,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_verbal_004.jpg",
+      "size": 47087,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_verbal_005.jpg",
+      "size": 51942,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_verbal_006.jpg",
+      "size": 43297,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_verbal_007.jpg",
+      "size": 45795,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_wait_001.jpg",
+      "size": 29706,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_wait_002.jpg",
+      "size": 44282,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_wait_003.jpg",
+      "size": 30021,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_wait_004.jpg",
+      "size": 30322,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/games/game_wait_005.jpg",
+      "size": 30880,
+      "group": "games"
+    },
+    {
+      "path": "assets/covers/learn/learn_001.jpg",
+      "size": 55680,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_002.jpg",
+      "size": 73890,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_003.jpg",
+      "size": 47277,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_004.jpg",
+      "size": 59638,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_005.jpg",
+      "size": 75020,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_006.jpg",
+      "size": 48575,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_007.jpg",
+      "size": 44487,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_008.jpg",
+      "size": 48815,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_009.jpg",
+      "size": 59614,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_010.jpg",
+      "size": 58761,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_011.jpg",
+      "size": 41429,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_012.jpg",
+      "size": 43977,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_013.jpg",
+      "size": 48242,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_014.jpg",
+      "size": 33109,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_015.jpg",
+      "size": 39389,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_016.jpg",
+      "size": 42078,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_017.jpg",
+      "size": 40058,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_018.jpg",
+      "size": 36296,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_019.jpg",
+      "size": 43324,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_020.jpg",
+      "size": 40659,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_021.jpg",
+      "size": 39243,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_022.jpg",
+      "size": 77388,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_023.jpg",
+      "size": 73656,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_024.jpg",
+      "size": 62955,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_025.jpg",
+      "size": 67385,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_026.jpg",
+      "size": 55580,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_027.jpg",
+      "size": 50214,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_028.jpg",
+      "size": 45749,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_029.jpg",
+      "size": 60326,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_030.jpg",
+      "size": 68007,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_031.jpg",
+      "size": 52010,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_032.jpg",
+      "size": 53465,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_033.jpg",
+      "size": 48191,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_034.jpg",
+      "size": 43286,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_035.jpg",
+      "size": 45469,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_036.jpg",
+      "size": 48315,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_037.jpg",
+      "size": 51164,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_038.jpg",
+      "size": 46898,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_039.jpg",
+      "size": 44096,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_040.jpg",
+      "size": 50462,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_041.jpg",
+      "size": 63551,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_042.jpg",
+      "size": 58040,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_043.jpg",
+      "size": 52637,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_044.jpg",
+      "size": 41508,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_045.jpg",
+      "size": 46128,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_046.jpg",
+      "size": 37904,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_047.jpg",
+      "size": 47485,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_048.jpg",
+      "size": 40596,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_049.jpg",
+      "size": 45223,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_050.jpg",
+      "size": 52660,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_051.jpg",
+      "size": 48314,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_052.jpg",
+      "size": 49194,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_053.jpg",
+      "size": 70001,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_054.jpg",
+      "size": 55134,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_055.jpg",
+      "size": 55983,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_056.jpg",
+      "size": 60849,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_057.jpg",
+      "size": 43067,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_058.jpg",
+      "size": 44329,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_059.jpg",
+      "size": 37945,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/learn/learn_060.jpg",
+      "size": 47797,
+      "group": "learn"
+    },
+    {
+      "path": "assets/covers/modules/eat.jpg",
+      "size": 45279,
+      "group": "shell"
+    },
+    {
+      "path": "assets/covers/modules/learn.jpg",
+      "size": 54799,
+      "group": "shell"
+    },
+    {
+      "path": "assets/covers/modules/play.jpg",
+      "size": 52781,
+      "group": "shell"
+    },
+    {
+      "path": "assets/covers/modules/story.jpg",
+      "size": 65047,
+      "group": "shell"
+    },
+    {
+      "path": "assets/covers/themed/aesop.jpg",
+      "size": 113829,
+      "group": "themed"
+    },
+    {
+      "path": "assets/covers/themed/alice.jpg",
+      "size": 106668,
+      "group": "themed"
+    },
+    {
+      "path": "assets/covers/themed/arabian.jpg",
+      "size": 122226,
+      "group": "themed"
+    },
+    {
+      "path": "assets/covers/themed/chinese_myth.jpg",
+      "size": 102792,
+      "group": "themed"
+    },
+    {
+      "path": "assets/covers/themed/folklore.jpg",
+      "size": 105839,
+      "group": "themed"
+    },
+    {
+      "path": "assets/covers/themed/grimm.jpg",
+      "size": 120466,
+      "group": "themed"
+    },
+    {
+      "path": "assets/covers/themed/happy_prince.jpg",
+      "size": 105126,
+      "group": "themed"
+    },
+    {
+      "path": "assets/covers/themed/idiom.jpg",
+      "size": 113354,
+      "group": "themed"
+    },
+    {
+      "path": "assets/covers/themed/mermaid.jpg",
+      "size": 159537,
+      "group": "themed"
+    },
+    {
+      "path": "assets/covers/themed/xyj.jpg",
+      "size": 83028,
+      "group": "themed"
+    },
+    {
+      "path": "assets/covers/welcome.jpg",
+      "size": 33487,
+      "group": "shell"
+    },
+    {
+      "path": "assets/icons/favicon.jpg",
+      "size": 1188,
+      "group": "shell"
+    },
+    {
+      "path": "assets/icons/heart.jpg",
+      "size": 8916,
+      "group": "shell"
+    },
+    {
+      "path": "assets/icons/home.jpg",
+      "size": 11383,
+      "group": "shell"
+    },
+    {
+      "path": "assets/icons/icon-192.jpg",
+      "size": 8454,
+      "group": "shell"
+    },
+    {
+      "path": "assets/icons/icon-512.jpg",
+      "size": 37772,
+      "group": "shell"
+    },
+    {
+      "path": "assets/icons/icon-maskable-512.jpg",
+      "size": 37772,
+      "group": "shell"
+    },
+    {
+      "path": "assets/icons/pwa-source.jpg",
+      "size": 793255,
+      "group": "misc"
+    },
+    {
+      "path": "assets/icons/scenes/bed.jpg",
+      "size": 6874,
+      "group": "shell"
+    },
+    {
+      "path": "assets/icons/scenes/cart.jpg",
+      "size": 7644,
+      "group": "shell"
+    },
+    {
+      "path": "assets/icons/scenes/empty.jpg",
+      "size": 10983,
+      "group": "shell"
+    },
+    {
+      "path": "assets/icons/scenes/home.jpg",
+      "size": 6953,
+      "group": "shell"
+    },
+    {
+      "path": "assets/icons/scenes/outdoor.jpg",
+      "size": 5171,
+      "group": "shell"
+    },
+    {
+      "path": "assets/icons/scenes/party.jpg",
+      "size": 15945,
+      "group": "shell"
+    },
+    {
+      "path": "assets/icons/scenes/rain.jpg",
+      "size": 6356,
+      "group": "shell"
+    },
+    {
+      "path": "assets/icons/scenes/talk.jpg",
+      "size": 4375,
+      "group": "shell"
+    },
+    {
+      "path": "assets/icons/scenes/trip.jpg",
+      "size": 7958,
+      "group": "shell"
+    },
+    {
+      "path": "assets/icons/scenes/wait.jpg",
+      "size": 6358,
+      "group": "shell"
+    },
+    {
+      "path": "assets/icons/settings.jpg",
+      "size": 10751,
+      "group": "shell"
+    },
+    {
+      "path": "assets/icons/star.jpg",
+      "size": 7253,
+      "group": "shell"
+    },
+    {
+      "path": "assets/voices/bajie.wav",
+      "size": 640078,
+      "group": "voices"
+    },
+    {
+      "path": "assets/voices/child.wav",
+      "size": 928078,
+      "group": "voices"
+    },
+    {
+      "path": "assets/voices/demon_female.wav",
+      "size": 880078,
+      "group": "voices"
+    },
+    {
+      "path": "assets/voices/demon_male.wav",
+      "size": 668878,
+      "group": "voices"
+    },
+    {
+      "path": "assets/voices/haizi.wav",
+      "size": 828878,
+      "group": "voices"
+    },
+    {
+      "path": "assets/voices/laohou.wav",
+      "size": 928078,
+      "group": "voices"
+    },
+    {
+      "path": "assets/voices/laozhe.wav",
+      "size": 720078,
+      "group": "voices"
+    },
+    {
+      "path": "assets/voices/male_adult.wav",
+      "size": 960078,
+      "group": "voices"
+    },
+    {
+      "path": "assets/voices/nvsheng.wav",
+      "size": 892878,
+      "group": "voices"
+    },
+    {
+      "path": "assets/voices/tangseng.wav",
+      "size": 640078,
+      "group": "voices"
+    },
+    {
+      "path": "assets/voices/wukong.wav",
+      "size": 1068878,
+      "group": "voices"
+    },
+    {
+      "path": "assets/voices/yaoguai.wav",
+      "size": 1040078,
+      "group": "voices"
+    },
+    {
+      "path": "assets/voices/zhonghou.wav",
+      "size": 640078,
+      "group": "voices"
+    }
+  ]
+}
