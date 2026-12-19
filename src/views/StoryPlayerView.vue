@@ -32,17 +32,38 @@ async function resolveAudio(src?: string) {
     return
   }
   revokeMediaUrl(src)
-  const { url } = await resolveMediaUrl(src)
+  const { url } = await resolveMediaUrl(src, { probe: true })
   audioSrc.value = url
 }
 const rates = [0.75, 1, 1.25]
 const autoAdvancing = ref(false)
 
+/**
+ * 切到当前故事并播放。
+ * 关键：音源解析是异步的（要查 Cache API / IndexedDB），必须等 src 真正换上再 play，
+ * 否则 play() 打在上一条（已释放）的音源上，自动连播就会静默失败。
+ */
+const loadToken = ref(0)
+async function loadCurrentAndPlay() {
+  const token = ++loadToken.value
+  await resolveAudio(story.value?.audio)
+  if (token !== loadToken.value) return
+  await nextTick()
+  if (token !== loadToken.value) return
+  if (!noAudio.value) void play()
+}
+
+/** 已绑定过的元素，避免 onMounted 与 watch(audioRef) 重复 bind 造成事件重复 */
+let boundEl: HTMLAudioElement | null = null
+
 /** 绑定音频后自动播放（进入播放页由用户点击触发，具备用户手势） */
 function bindAndPlay(el: HTMLAudioElement | null) {
   if (!el) return
-  bind(el)
-  if (!noAudio.value) play()
+  if (boundEl !== el) {
+    bind(el)
+    boundEl = el
+  }
+  void loadCurrentAndPlay()
 }
 
 function setRate(r: number) {
@@ -84,16 +105,13 @@ watch(
     settings.recordView('story', id.value)
     reset()
     if (autoAdvancing.value) autoAdvancing.value = false
-    void resolveAudio(story.value?.audio)
-    nextTick(() => {
-      if (!noAudio.value) play()
-    })
+    void loadCurrentAndPlay()
   },
 )
 
 onMounted(() => {
   settings.recordView('story', id.value)
-  if (audioRef.value) bindAndPlay(audioRef.value)
+  bindAndPlay(audioRef.value)
 })
 
 // 故事数据异步加载、audio 元素渲染后再绑定播放器（首次进入时 onMounted 可能拿不到元素）
@@ -102,6 +120,8 @@ watch(audioRef, (el) => {
 })
 
 onBeforeUnmount(() => {
+  boundEl = null
+  loadToken.value++
   unbind()
 })
 
@@ -111,7 +131,6 @@ watch(story, (s) => {
     const img = new Image()
     img.src = s.cover
   }
-  void resolveAudio(s?.audio)
 })
 </script>
 
@@ -245,7 +264,7 @@ watch(story, (s) => {
       </p>
     </div>
 
-    <audio ref="audioRef" :src="audioSrc || story.audio || undefined" />
+    <audio ref="audioRef" :src="audioSrc || undefined" />
   </div>
   <div v-else class="flex h-full flex-col">
     <AppHeader title="故事" showBack colorClass="story" />

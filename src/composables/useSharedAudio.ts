@@ -52,7 +52,7 @@ export function useSharedAudio() {
     if (audioEl.dataset.audioId !== id) {
       // 释放上一条的 objectURL
       if (audioEl.dataset.audioSrc) revokeMediaUrl(audioEl.dataset.audioSrc)
-      const { url } = await resolveMediaUrl(src)
+      const { url } = await resolveMediaUrl(src, { probe: true })
       if (!audioEl) return // 等待期间可能已被销毁
       audioEl.dataset.audioId = id
       audioEl.dataset.audioSrc = src

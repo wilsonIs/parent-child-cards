@@ -2,7 +2,9 @@
  * 构建期媒体清单生成脚本。
  *
  * 扫描 public/assets 下的真实文件（path + size），按目录/文件名规则分组，
- * 输出 src/data/media-manifest.json，供运行时计算分档体积与「已缓存 X/Y」。
+ * 输出 public/media-manifest.json，供运行时计算分档体积与「已缓存 X/Y」。
+ * 注意：清单有上千条、上百 KB，必须放在 public 由运行时按需 fetch，
+ * 不能 import 进主包（否则首屏要额外解析上百 KB JSON）。
  *
  * 不在代码里硬编码文件清单；文件增减由本脚本在每次构建时重新生成。
  * 稀疏检出 / 缺目录时按实际存在的文件输出，不报错。
@@ -13,7 +15,7 @@ import { fileURLToPath } from 'node:url'
 
 const root = fileURLToPath(new URL('..', import.meta.url))
 const publicDir = join(root, 'public', 'assets')
-const outFile = join(root, 'src', 'data', 'media-manifest.json')
+const outFile = join(root, 'public', 'media-manifest.json')
 
 // 与 src/services/cacheVersion.ts 的 CACHE_VERSION 保持一致（从源码读取，避免两处漂移）
 let version = 'v1'

@@ -31,3 +31,6 @@ public/assets/tmp/
 
 # 音频处理备份
 *.bak
+
+# 构建期生成的媒体清单（每次 build 重新生成）
+public/media-manifest.json

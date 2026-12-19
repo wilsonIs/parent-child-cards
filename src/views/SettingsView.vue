@@ -1,6 +1,8 @@
 <script setup lang="ts">
+import { onMounted } from 'vue'
 import AppHeader from '@/components/AppHeader.vue'
 import OfflineCachePanel from '@/components/OfflineCachePanel.vue'
+import { useMediaCache } from '@/composables/useMediaCache'
 import { useSettingsStore } from '@/stores/settings'
 import { useFavoritesStore } from '@/stores/favorites'
 import { useTodayStore } from '@/stores/today'
@@ -9,6 +11,10 @@ import { POEM_GRADES } from '@/config/modules'
 const settings = useSettingsStore()
 const fav = useFavoritesStore()
 const today = useTodayStore()
+
+// 设置页直接进来时，别等 App 的空闲初始化（清单一到位，面板就有数）
+const { init: initMediaCache } = useMediaCache()
+onMounted(() => void initMediaCache())
 
 const PLAYBACK_RATES = [0.75, 1, 1.25]
 

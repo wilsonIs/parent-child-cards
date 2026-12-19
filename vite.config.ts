@@ -13,10 +13,6 @@ export default defineConfig({
     vue(),
     VitePWA({
       registerType: 'autoUpdate',
-      // 注意：这里只保留 glob 覆盖不到的文件。
-      // 图标已由 globPatterns 收录，若在此重复声明，Workbox 会抛
-      // add-to-cache-list-conflicting-entries，整个 SW 直接不工作。
-      includeAssets: ['manifest.json'],
       manifest: false,
       workbox: {
         // 关键：运行时必须内联。否则 workbox 被拆成独立 chunk，

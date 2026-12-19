@@ -27,7 +27,6 @@ import type {
   MediaManifest,
   MediaMeta,
 } from '@/types/media'
-import manifestJson from '@/data/media-manifest.json'
 
 /* -------------------------------------------------------------------------- */
 /* 基础工具                                                                    */
@@ -71,7 +70,56 @@ export function swAvailable(): boolean {
 /* 单例状态                                                                    */
 /* -------------------------------------------------------------------------- */
 
-const manifest = manifestJson as unknown as MediaManifest
+/* -------------------------------------------------------------------------- */
+/* 清单（运行时按需加载，不进主包）                                             */
+/* -------------------------------------------------------------------------- */
+
+let manifest: MediaManifest = {
+  version: CACHE_VERSION,
+  generatedAt: '',
+  groups: {},
+  entries: [],
+}
+let manifestLoaded = false
+let manifestPromise: Promise<void> | null = null
+/** path → entry，O(1) 查询；清单加载后重建 */
+let entryByPath: Map<string, MediaEntry> | null = null
+
+export function isManifestLoaded(): boolean {
+  return manifestLoaded
+}
+
+/**
+ * 加载构建期生成的清单（public/media-manifest.json，约 100~200KB）。
+ * 只在空闲初始化或设置页打开时调用，避免拖慢首屏。
+ */
+export async function loadManifest(): Promise<void> {
+  if (manifestLoaded) return
+  if (manifestPromise) return manifestPromise
+  manifestPromise = (async () => {
+    try {
+      const res = await fetch(assetUrl('media-manifest.json'), {
+        credentials: 'same-origin',
+      })
+      if (!res.ok) throw new Error(`HTTP ${res.status}`)
+      manifest = (await res.json()) as MediaManifest
+      manifestLoaded = true
+      entryByPath = new Map(manifest.entries.map((e) => [e.path, e]))
+      scheduleEmit()
+    } catch (err) {
+      manifestLoaded = false
+      console.warn('媒体清单加载失败，离线缓存功能降级', err)
+    } finally {
+      manifestPromise = null
+    }
+  })()
+  return manifestPromise
+}
+
+function entryOf(path: string): MediaEntry | undefined {
+  if (!entryByPath) entryByPath = new Map(manifest.entries.map((e) => [e.path, e]))
+  return entryByPath.get(path)
+}
 
 /** path → 元数据（内存索引；启动时从后端回填） */
 const metaMap = new Map<string, MediaMeta>()
@@ -122,12 +170,23 @@ export function groupSummary(group: MediaGroupId) {
 
 function remember(meta: MediaMeta) {
   metaMap.set(meta.path, meta)
-  for (const fn of listeners) fn()
+  scheduleEmit()
 }
 
 function forget(path: string) {
   metaMap.delete(path)
-  for (const fn of listeners) fn()
+  scheduleEmit()
+}
+
+/** 批量下载时会有大量 remember，合并成一次微任务通知，避免逐条重渲染 */
+let emitScheduled = false
+function scheduleEmit() {
+  if (emitScheduled) return
+  emitScheduled = true
+  queueMicrotask(() => {
+    emitScheduled = false
+    for (const fn of listeners) fn()
+  })
 }
 
 /** 仅查内存索引（列表徽标用，不碰后端） */
@@ -201,6 +260,8 @@ async function removeFromBackend(meta: MediaMeta): Promise<void> {
 
 /** 启动时回填元数据索引，并清理版本过期条目 */
 export async function initCache(): Promise<void> {
+  // 清单先到位，后续才能算「已缓存 X/Y」与分档体积
+  await loadManifest()
   // 1) IDB 元数据
   if (isIdbAvailable()) {
     const metas = await idbAllMeta()
@@ -219,7 +280,7 @@ export async function initCache(): Promise<void> {
     for (const req of keys) {
       const path = toAssetPath(req.url)
       if (metaMap.has(path)) continue
-      const entry = manifest.entries.find((e) => e.path === path)
+      const entry = entryOf(path)
       remember({
         path,
         size: entry?.size ?? 0,
@@ -239,6 +300,7 @@ export async function initCache(): Promise<void> {
       emptyProgress(list.length, summary?.bytes ?? 0),
     )
   }
+  scheduleEmit()
 }
 
 /* -------------------------------------------------------------------------- */
@@ -380,7 +442,7 @@ export function resumeAll(): void {
 export function retryFailed(group: MediaGroupId): void {
   const s = snapshot(group)
   for (const path of s.failed) {
-    const entry = manifest.entries.find((e) => e.path === path)
+    const entry = entryOf(path)
     if (entry) queue.push({ entry, group, attempts: 0 })
   }
   s.failed = []
@@ -408,7 +470,7 @@ export async function clearGroup(group: MediaGroupId): Promise<void> {
     const keys = await cache.keys()
     for (const req of keys) {
       const path = toAssetPath(req.url)
-      const entry = manifest.entries.find((e) => e.path === path)
+      const entry = entryOf(path)
       if (entry?.group === group) await cache.delete(req)
     }
   }
@@ -489,18 +551,31 @@ const objectUrls = new Map<string, string>()
  */
 export async function resolveMediaUrl(
   src: string,
+  opts?: { probe?: boolean },
 ): Promise<{ url: string; blobUrl: boolean }> {
   const path = toAssetPath(src)
-  let blob: Blob | null = null
   const meta = metaMap.get(path)
-  if (meta && meta.version === CACHE_VERSION) {
-    blob = meta.backend === 'idb' ? await idbGetBlob(path) : await readFromCacheApi(path)
+  if (!meta || meta.version !== CACHE_VERSION) {
+    // 索引里没有：默认直接返回网络地址，不碰 Cache API。
+    // 列表里每张图都先等一次 cache.open()+match() 才开始下载，首屏会明显变慢。
+    // 音频这类「一次只播一个、离线必须能响」的场景传 probe=true，
+    // 做一次定向 cache.match（启动时索引还没回填也能命中）。
+    if (!opts?.probe) return { url: assetUrl(path), blobUrl: false }
+    const probed = await readFromCacheApi(path)
+    if (!probed) return { url: assetUrl(path), blobUrl: false }
+    const prev = objectUrls.get(path)
+    if (prev) URL.revokeObjectURL(prev)
+    const probeUrl = URL.createObjectURL(probed)
+    objectUrls.set(path, probeUrl)
+    return { url: probeUrl, blobUrl: true }
   }
+  const blob =
+    meta.backend === 'idb' ? await idbGetBlob(path) : await readFromCacheApi(path)
   if (!blob) {
-    // 索引在但后端丢了：兜底再试一次 Cache API
-    blob = await readFromCacheApi(path)
+    // 索引在但后端丢了：回退网络，并清掉失效索引
+    forget(path)
+    return { url: assetUrl(path), blobUrl: false }
   }
-  if (!blob) return { url: assetUrl(path), blobUrl: false }
 
   const existing = objectUrls.get(path)
   if (existing) URL.revokeObjectURL(existing)

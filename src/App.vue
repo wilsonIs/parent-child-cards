@@ -6,9 +6,18 @@ import { useMediaCache } from '@/composables/useMediaCache'
 // PWA 更新检测
 const { needRefresh, offlineReady, update, close } = usePWAUpdate()
 
-// 离线缓存：回填索引、对账过期条目，并自动缓存首屏壳资源
+// 离线缓存：回填索引、对账过期条目，并自动缓存首屏壳资源。
+// 放到首帧之后的空闲时段：清单加载 + cache.keys() 对账都要占主线程，
+// 和首屏渲染抢资源会明显拖慢「打开」的手感。
 const { init: initMediaCache } = useMediaCache()
-onMounted(() => void initMediaCache())
+function runWhenIdle(fn: () => void) {
+  const w = window as Window & {
+    requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number
+  }
+  if (w.requestIdleCallback) w.requestIdleCallback(fn, { timeout: 2500 })
+  else setTimeout(fn, 1500)
+}
+onMounted(() => runWhenIdle(() => void initMediaCache()))
 
 // 需要缓存的页面组件名（与路由 meta.keepAlive 对应）
 const cachedViews = computed(() => [
